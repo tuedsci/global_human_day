@@ -1,0 +1,41 @@
+continent,category,hoursPerDay
+Africa,Deliberate neural restructuring,1.54
+Africa,Experience oriented,6.728
+Africa,Food provision,1.808
+Africa,Maintenance of surroundings,0.768
+Africa,Nonfood provision,0.136
+Africa,Organization,2.003
+Africa,Somatic maintenance,10.597
+Africa,Technosphere modification,0.413
+Americas,Deliberate neural restructuring,1.222
+Americas,Experience oriented,6.86
+Americas,Food provision,1.155
+Americas,Maintenance of surroundings,0.91
+Americas,Nonfood provision,0.082
+Americas,Organization,2.587
+Americas,Somatic maintenance,10.423
+Americas,Technosphere modification,0.762
+Asia,Deliberate neural restructuring,1.269
+Asia,Experience oriented,6.458
+Asia,Food provision,2.048
+Asia,Maintenance of surroundings,0.673
+Asia,Nonfood provision,0.108
+Asia,Organization,2.005
+Asia,Somatic maintenance,10.745
+Asia,Technosphere modification,0.712
+Europe,Deliberate neural restructuring,0.945
+Europe,Experience oriented,7.045
+Europe,Food provision,1.229
+Europe,Maintenance of surroundings,1.038
+Europe,Nonfood provision,0.134
+Europe,Organization,2.394
+Europe,Somatic maintenance,10.385
+Europe,Technosphere modification,0.829
+Oceania,Deliberate neural restructuring,1.082
+Oceania,Experience oriented,7.007
+Oceania,Food provision,0.947
+Oceania,Maintenance of surroundings,1.006
+Oceania,Nonfood provision,0.085
+Oceania,Organization,2.681
+Oceania,Somatic maintenance,10.43
+Oceania,Technosphere modification,0.784

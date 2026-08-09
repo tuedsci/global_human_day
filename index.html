@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Global Human Day</title>
+  <link rel="stylesheet" href="web/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+</head>
+<body>
+  <header id="topbar">
+    <div class="bar-inner">
+      <a class="brand" href="#hero" aria-label="The Global Human Day - back to top">
+        <span class="brand-dot"></span>The&nbsp;Global&nbsp;Human&nbsp;Day
+      </a>
+      <nav id="chapter-nav" aria-label="Chapters">
+        <a href="#hero" data-ch="0"><span class="n">01</span><span class="t">One day, whole</span></a>
+        <a href="#universal-scene" data-ch="1"><span class="n">02</span><span class="t">What we all share</span></a>
+        <a href="#divergence-scene" data-ch="2"><span class="n">03</span><span class="t">What divides us</span></a>
+        <a href="#enjoyment-scene" data-ch="3"><span class="n">04</span><span class="t">What it means</span></a>
+        <a href="#method-scene" data-ch="4"><span class="n">05</span><span class="t">The record</span></a>
+      </nav>
+      <button id="nav-toggle" aria-label="Open chapter menu" aria-expanded="false" aria-controls="chapter-nav">
+        <span class="bars"></span>
+      </button>
+    </div>
+    <div id="progress"></div>
+  </header>
+  <div id="tooltip"></div>
+
+  <!-- 1. Hero -->
+  <section id="hero" class="scene">
+    <div class="inner">
+      <div class="kicker">Viz Con 2026 &middot; How the world lives</div>
+      <h1>Every day, humanity spends<br><span class="big-number">186 billion hours</span><br>being alive.</h1>
+      <p class="lede">Eight billion people, twenty-four hours each. Pool every one of those hours into a single day &mdash; how does the human race actually spend its time?</p>
+      <div class="scroll-cue">scroll to spend the day &darr;</div>
+    </div>
+  </section>
+
+  <!-- 2. KPI band -->
+  <section id="kpis" class="scene short">
+    <div class="inner">
+      <div class="chapter">The day at a glance</div>
+      <h2>One day, measured</h2>
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <p style="margin-top:22px; font-size:14px">Computed from real data: <em>The Global Human Day</em> (Fajzel, Galbraith et al., PNAS 2023) &mdash; a population-weighted composite of national time-use surveys across 199 countries.</p>
+    </div>
+  </section>
+
+  <!-- 3. The whole: radial clock -->
+  <section id="whole" class="scene">
+    <div class="inner">
+      <div class="chapter">The whole</div>
+      <h2>One day, shared by everyone</h2>
+      <p>This is the average human day as a 24-hour clock &mdash; not one country or one person, but the entire species averaged into a single rotation, split into eight categories of activity. Hover any wedge for detail.</p>
+      <figure>
+        <div class="chart" id="clock"></div>
+        <figcaption>The average global day by activity category (hours). Source: The Global Human Day, PNAS 2023.</figcaption>
+      </figure>
+      <p>Nearly half of it goes to <span class="hl">somatic maintenance</span> alone &mdash; the upkeep of being a living body.</p>
+    </div>
+  </section>
+
+  <!-- 4. Three grand groupings -->
+  <section id="grand-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">Three kinds of time</div>
+      <h2>Ourselves, the world, and getting around</h2>
+      <p>Group the day by what our hours are ultimately <em>for</em>, and a striking balance appears: the overwhelming majority is spent on <span class="hl">ourselves</span> &mdash; our bodies, minds, and experiences.</p>
+      <figure>
+        <div class="chart" id="grand"></div>
+        <figcaption>The 24-hour day grouped into three higher-order categories (share of day). Hover for hours.</figcaption>
+      </figure>
+      <p>Only a sliver is spent reshaping the world around us. Hold that thought.</p>
+    </div>
+  </section>
+
+  <!-- 5. The universal -->
+  <section id="universal-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">The universal</div>
+      <h2>Sleep is the one thing we all agree on</h2>
+      <p>Rank every activity and one truth dominates: <span class="hl">sleep and bedrest</span> is by far the largest, at over nine hours. It is also the most <em>universal</em> &mdash; across continents it barely varies at all (a coefficient of variation of just 0.02). Whatever else divides us, we all close our eyes for about the same share of the day.</p>
+      <figure>
+        <div class="chart" id="universal"></div>
+        <figcaption>The global day by 24 subcategories, coloured by category. Hover for the range across continents.</figcaption>
+      </figure>
+      <p>The things that <em>do</em> vary are telling: growing and gathering food swings the most of all &mdash; from a few minutes to nearly an hour a day depending on where you live.</p>
+      <p style="font-size:14px; color:var(--muted); border-left:3px solid var(--line); padding-left:14px">
+      A modern footnote: passive, interactive and social time &mdash; the largest waking slice at
+      about 4.6h &mdash; is increasingly screen time. In the US and UK, measured daily media
+      <em>exposure</em> now approaches 11 hours once overlapping devices are counted (Ampere
+      Analysis, 2026) &mdash; not a clean slice of the 24-hour day, but a sign of how the
+      <em>content</em> of our hours is shifting even when the hours are not.</p>
+    </div>
+  </section>
+
+  <!-- 5b. Sleep: survey vs wearable -->
+  <section id="sleep-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">A closer look</div>
+      <h2>But your fitness tracker disagrees</h2>
+      <p>That flat, universal nine hours comes from people describing their own day. When
+      researchers measured sleep with <span class="hl">wearables</span> instead &mdash; 11
+      million nights across 47 countries &mdash; adults averaged closer to <span class="hl">7.5
+      hours</span>. The gap is time in bed but not asleep, plus the children our global figure
+      includes.</p>
+      <figure>
+        <div class="chart" id="sleep-compare"></div>
+        <figcaption>Self-reported (PNAS global day, all ages) vs wearable-measured sleep (adults 18+). Sources: PNAS 2023; global wearables study.</figcaption>
+      </figure>
+      <p>And the "constant" hides real difference: <span class="hl">East Asia sleeps least and
+      latest</span>, and people sleep about <span class="hl">4.4 minutes less for every extra
+      hour of daylight</span>.</p>
+    </div>
+  </section>
+
+  <!-- 6. Regional divergence -->
+  <section id="divergence-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">The divergence</div>
+      <h2>Where the day pulls apart</h2>
+      <p>Pick a continent and watch the day reshape itself. The body's needs stay put, but the hours spent <span class="hl">growing food</span> versus <span class="hl">building the technosphere</span> trade places as you move across the world.</p>
+      <div class="controls" id="divergence-controls"></div>
+      <figure>
+        <div class="chart" id="divergence"></div>
+        <div class="readout" id="divergence-readout"></div>
+        <figcaption>The 24-hour day by continent (population-weighted). Same colours as the clock above.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 7. Income gradient -->
+  <section id="income-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">The gradient</div>
+      <h2>What money buys is time</h2>
+      <p>Sort the world's countries by income and a gradient emerges. As nations get richer, the hours freed from <span class="hl">growing and preparing food</span> don't turn into more rest &mdash; they flow into leisure, learning, and building the physical world. Toggle categories to trace each one.</p>
+      <div class="controls" id="income-controls"></div>
+      <figure>
+        <div class="chart" id="income"></div>
+        <figcaption>Hours per day by activity across GDP-per-capita groups (population-weighted). Source: Global Human Day + IMF.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 8b. Marchetti / travel-time budget -->
+  <section id="marchetti-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">The hour that never changes</div>
+      <h2>We have always travelled about an hour a day</h2>
+      <p>One line in the data barely moves with wealth: <span class="hl">human transportation</span>.
+      The global day spends roughly <span class="hl">0.9 hours</span> getting people from place to
+      place &mdash; and that lands almost exactly on <span class="hl">Marchetti's constant</span>, the
+      long-observed finding that people average about <span class="hl">one hour of travel a day</span>
+      across cities, incomes, and even centuries. Faster transport doesn't buy us time; we just
+      travel farther.</p>
+      <figure>
+        <div class="chart" id="marchetti"></div>
+        <figcaption>Our human-transportation time (PNAS global day) against the ~1-hour travel-time budget (Marchetti/Zahavi).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 8c. Gender -->
+  <section id="gender-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">Whose day is it?</div>
+      <h2>The average erases the biggest divide of all</h2>
+      <p>Pool everyone together and the day looks neutral. Split it by sex and it doesn't.
+      Worldwide, <span class="hl">women do about three times as much unpaid care and domestic
+      work as men</span> &mdash; roughly <span class="hl">4h25m a day versus 1h23m</span>. The
+      hours that hold households together are real work, but they are unpaid and largely
+      invisible.</p>
+      <figure>
+        <div class="chart" id="gender"></div>
+        <div class="readout" id="gender-readout"></div>
+        <figcaption>Paid vs unpaid work per day by sex, OECD average (minutes). Bars extend from the centre: men left, women right. Global unpaid-care gap: ILO / UN Women (SDG 5.4.1).</figcaption>
+      </figure>
+      <p>Women end up working <em>more</em> in total &mdash; the difference is simply that far
+      more of their day goes unpaid. And in lower-income countries the gap is wider still.</p>
+    </div>
+  </section>
+
+  <!-- 8f. Enjoyment -->
+  <section id="enjoyment-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">How the hours feel</div>
+      <h2>We spend the most time on what feels the least</h2>
+      <p>Hours say what we do; they don't say how it feels. When people rate their own days
+      minute by minute (the <span class="hl">Day Reconstruction Method</span>), a stubborn ranking
+      appears: connection, rest, and play feel best; <span class="hl">work and commuting feel
+      worst</span>, with chores and even childcare surprisingly low. Yet those lower-rated
+      activities are exactly where much of the day goes.</p>
+      <figure>
+        <div class="chart" id="enjoyment"></div>
+        <figcaption>Everyday activities ranked best-to-worst felt (ordinal ranking, Day Reconstruction Method; Kahneman et al. 2004). Coloured by our activity categories.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 8. Discovery -->
+  <section id="discovery" class="scene">
+    <div class="inner" id="discovery-stat">
+      <div class="chapter">The discovery</div>
+      <div class="stat">0 min</div>
+      <p class="stat-sub"></p>
+      <p style="margin-top:24px">Everything that defines the Anthropocene &mdash; our cities, factories, power grids, and machines &mdash; is built and run in the thinnest sliver of the human day. The rest is spent simply living.</p>
+    </div>
+  </section>
+
+  <!-- 9. Close -->
+  <section id="wrap" class="scene">
+    <div class="inner">
+      <div class="chapter">The close</div>
+      <h2>This is how the world lives</h2>
+      <p>Not in the extraordinary, but in the ordinary: sleeping, eating, caring, talking, and resting. At the scale of the whole species, the human day is dominated not by work or machines, but by the quiet, universal business of being alive.</p>
+      <div class="legend">
+        <span><i style="background:var(--c-somatic)"></i> Somatic maintenance</span>
+        <span><i style="background:var(--c-experience)"></i> Experience oriented</span>
+        <span><i style="background:var(--c-deliberate)"></i> Deliberate neural restructuring</span>
+        <span><i style="background:var(--c-organization)"></i> Organization</span>
+        <span><i style="background:var(--c-food)"></i> Food provision</span>
+        <span><i style="background:var(--c-maintenance)"></i> Maintenance of surroundings</span>
+        <span><i style="background:var(--c-technosphere)"></i> Technosphere modification</span>
+        <span><i style="background:var(--c-nonfood)"></i> Nonfood provision</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Data & method (final section) -->
+  <section id="method-scene" class="scene short">
+    <div class="inner">
+      <div class="chapter">How this was built</div>
+      <h2>Data &amp; method</h2>
+
+      <p>The heart of this story is one peer-reviewed dataset that estimates how the whole human
+      population spends its 24&nbsp;hours, built from national time-use surveys, employment
+      statistics, and a model for children. World figures come straight from its published global
+      day; the regional and income views are re-weighted by each country's population, and the
+      24 activities are grouped into 8 categories and 3 higher-order themes following the paper.
+      A few scenes add <span class="hl">separately-sourced context</span> &mdash; on sleep,
+      travel, gender, and how activities feel &mdash; which come from different studies and
+      populations, so they sit alongside the global day rather than being merged into it.</p>
+
+      <div class="refs">
+        <div class="ref-group">
+          <h3>Core dataset &amp; paper</h3>
+          <ul>
+            <li><a href="https://doi.org/10.1073/pnas.2219564120" target="_blank" rel="noopener">The Global Human Day</a> &mdash; Fajzel, Galbraith et al., <em>PNAS</em> 120(25), 2023.</li>
+            <li><a href="https://doi.org/10.5281/zenodo.8040631" target="_blank" rel="noopener">Dataset on Zenodo</a> (CC-BY-NC-ND) · <a href="https://www.humanchronome.org/" target="_blank" rel="noopener">Human Chronome Project</a>, McGill University.</li>
+          </ul>
+        </div>
+        <div class="ref-group">
+          <h3>Context sources</h3>
+          <ul>
+            <li><span class="hl">Sleep:</span> global wearables study &mdash; <a href="https://pubmed.ncbi.nlm.nih.gov/32886772/" target="_blank" rel="noopener">Jonasdottir, Minor &amp; Lehmann, <em>SLEEP</em> 2021</a>.</li>
+            <li><span class="hl">Travel:</span> <a href="https://en.wikipedia.org/wiki/Marchetti%27s_constant" target="_blank" rel="noopener">Marchetti's constant</a> / Zahavi travel-time budget.</li>
+            <li><span class="hl">Gender:</span> <a href="https://www.ilo.org/topics/care-economy" target="_blank" rel="noopener">ILO care-economy data</a> (unpaid care) and the <a href="https://www.oecd.org/en/data/datasets/time-use-database.html" target="_blank" rel="noopener">OECD Time Use Database</a>.</li>
+            <li><span class="hl">Enjoyment:</span> the <a href="https://www.science.org/doi/10.1126/science.1103572" target="_blank" rel="noopener">Day Reconstruction Method</a> &mdash; Kahneman et al., <em>Science</em> 2004.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="built-with">
+      <span class="bw-label">Built with</span>
+      <span class="chip"><img src="web/logos/python.svg" alt="" width="18" height="18" />Python</span>
+      <span class="chip"><img src="web/logos/pandas.svg" alt="" width="18" height="18" />pandas</span>
+      <span class="chip"><img src="web/logos/d3js.svg" alt="" width="18" height="18" />D3.js</span>
+      <span class="chip"><img src="web/logos/html5.svg" alt="" width="18" height="18" />HTML5</span>
+      <span class="chip"><img src="web/logos/css3.svg" alt="" width="18" height="18" />CSS3</span>
+    </div>
+    <div class="foot-credit">Amazon Viz Con 2026 &mdash; <span>How the world lives, thrives, and connects</span></div>
+  </footer>
+
+  <script src="web/story.js"></script>
+</body>
+</html>

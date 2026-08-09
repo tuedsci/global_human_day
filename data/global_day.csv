@@ -1,0 +1,25 @@
+subcategory,category,grand,hoursPerDay,uncertainty,share_pct
+Sleep & bedrest,Somatic maintenance,Directed at ourselves,9.1,0.39,37.92
+Passive,Experience oriented,Directed at ourselves,2.59,0.24,10.79
+Meals,Experience oriented,Directed at ourselves,1.6,0.22,6.67
+Social,Experience oriented,Directed at ourselves,1.12,0.1,4.67
+Schooling & research,Deliberate neural restructuring,Directed at ourselves,1.07,0.07,4.46
+Hygiene & grooming,Somatic maintenance,Directed at ourselves,1.05,0.2,4.38
+Food preparation,Food provision,Altering the external world,0.92,0.07,3.83
+Allocation,Organization,Organization & movement,0.91,0.06,3.79
+Human transportation,Organization,Organization & movement,0.9,0.22,3.75
+Interactive,Experience oriented,Directed at ourselves,0.88,0.12,3.67
+Food growth & collection,Food provision,Altering the external world,0.81,0.05,3.38
+Inhabited environment,Maintenance of surroundings,Altering the external world,0.75,0.06,3.12
+Active recreation,Experience oriented,Directed at ourselves,0.42,0.05,1.75
+Artifacts,Technosphere modification,Altering the external world,0.42,0.02,1.75
+Material transportation,Organization,Organization & movement,0.31,0.05,1.29
+Physical child care,Somatic maintenance,Directed at ourselves,0.29,0.03,1.21
+Buildings,Technosphere modification,Altering the external world,0.22,0.08,0.92
+Health care,Somatic maintenance,Directed at ourselves,0.2,0.2,0.83
+Religious practice,Deliberate neural restructuring,Directed at ourselves,0.2,0.05,0.83
+Materials,Nonfood provision,Altering the external world,0.07,0.01,0.29
+Food processing,Food provision,Altering the external world,0.07,0.01,0.29
+Infrastructure,Technosphere modification,Altering the external world,0.05,0.0,0.21
+Energy,Nonfood provision,Altering the external world,0.04,0.01,0.17
+Waste management,Maintenance of surroundings,Altering the external world,0.01,0.0,0.04

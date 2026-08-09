@@ -1,0 +1,33 @@
+income_group,category,hoursPerDay
+High income,Deliberate neural restructuring,1.054
+High income,Experience oriented,7.215
+High income,Food provision,0.984
+High income,Maintenance of surroundings,0.923
+High income,Nonfood provision,0.055
+High income,Organization,2.609
+High income,Somatic maintenance,10.391
+High income,Technosphere modification,0.77
+Low income,Deliberate neural restructuring,1.516
+Low income,Experience oriented,6.467
+Low income,Food provision,1.927
+Low income,Maintenance of surroundings,0.799
+Low income,Nonfood provision,0.129
+Low income,Organization,2.043
+Low income,Somatic maintenance,10.687
+Low income,Technosphere modification,0.434
+Lower-middle,Deliberate neural restructuring,1.497
+Lower-middle,Experience oriented,6.58
+Lower-middle,Food provision,1.909
+Lower-middle,Maintenance of surroundings,0.701
+Lower-middle,Nonfood provision,0.095
+Lower-middle,Organization,1.832
+Lower-middle,Somatic maintenance,10.798
+Lower-middle,Technosphere modification,0.601
+Upper-middle,Deliberate neural restructuring,0.998
+Upper-middle,Experience oriented,6.414
+Upper-middle,Food provision,2.033
+Upper-middle,Maintenance of surroundings,0.736
+Upper-middle,Nonfood provision,0.156
+Upper-middle,Organization,2.303
+Upper-middle,Somatic maintenance,10.542
+Upper-middle,Technosphere modification,0.834

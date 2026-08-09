@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large raw source data (regenerate with code/fetch_data.py)
+data/raw/
+
+# Private / working files kept out of the public repo
+NOTES.md
+docs/
+
+# Scratch
+_*.py
+_*.txt
+*.part
+
+# OS
+.DS_Store
+Thumbs.db
