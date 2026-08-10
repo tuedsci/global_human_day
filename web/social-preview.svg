@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="72%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#16202e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- text block -->
+  <text x="80" y="150" fill="#fbbf24" font-size="24" font-weight="700" letter-spacing="2">AMAZON VIZ CON 2026</text>
+  <text x="78" y="256" fill="#f2f5fa" font-size="82" font-weight="800">The Global</text>
+  <text x="78" y="346" fill="#f2f5fa" font-size="82" font-weight="800">Human Day</text>
+  <text x="80" y="416" fill="#c9d3e0" font-size="30">How the whole species spends its 24 hours.</text>
+  <text x="80" y="524" fill="#97a3b4" font-size="24">Interactive data story &#183; built on real, published data</text>
+  <text x="80" y="562" fill="#97a3b4" font-size="24">by <tspan fill="#f2f5fa" font-weight="700">Tue Nguyen</tspan></text>
+
+  <!-- donut motif: 77% of the day on ourselves -->
+  <g transform="translate(980,315)">
+    <circle r="150" fill="none" stroke="#26303c" stroke-width="46"/>
+    <circle r="150" fill="none" stroke="#fbbf24" stroke-width="46"
+            stroke-dasharray="725 942" transform="rotate(-90)"/>
+    <text x="0" y="-6" text-anchor="middle" fill="#fbbf24" font-size="58" font-weight="800">24h</text>
+    <text x="0" y="34" text-anchor="middle" fill="#97a3b4" font-size="22">one human day</text>
+  </g>
+</svg>

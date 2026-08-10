@@ -161,7 +161,7 @@ def build_kpis_summary(cats, grand, ghd, world_pop):
     collective_hours_b = world_pop * 24 / 1e9
 
     kpis = [
-        (1, round(collective_hours_b), "B", "hours a day", "8 billion people x 24 hours"),
+        (1, round(collective_hours_b), "B", "hours a day", f"{world_pop / 1e9:.2f} billion people x 24 hours"),
         (2, sleep, "h", "asleep", "the single largest human activity"),
         (3, round(self_h / 24 * 100), "%", "on ourselves", "sleep, care, meals, leisure, learning"),
         (4, round(external_h / 24 * 100), "%", "reshaping the world", "food, energy, building, upkeep"),

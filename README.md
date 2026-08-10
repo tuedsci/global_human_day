@@ -1,13 +1,13 @@
 # The Global Human Day
 
-If all 8 billion of us shared a single 24-hour day, how would we spend it? This is a
-scroll-driven, interactive data story that answers that question, built on published
-time-use research.
+If all of humanity, nearly 8 billion people, shared a single 24-hour day, how would we
+spend it? This is a scroll-driven, interactive data story that answers that question, built
+on published time-use research.
 
 **Live demo:** https://your-username.github.io/global-human-day/
 
-Made for the Amazon Analyticon Viz Contest 2026 (theme: "How the world lives, thrives, and
-connects").
+By **Tue Nguyen**. Made for the Amazon Analyticon Viz Contest 2026 (theme: "How the world
+lives, thrives, and connects").
 
 ## Running it locally
 

@@ -1,12 +1,10 @@
-rank,activity,category
-1,Intimate relations,Experience oriented
-2,Socializing,Experience oriented
-3,Relaxing,Experience oriented
-4,Eating,Experience oriented
-5,Exercising,Experience oriented
-6,Watching TV,Experience oriented
-7,Preparing food,Food provision
-8,Caring for children,Somatic maintenance
-9,Housework,Maintenance of surroundings
-10,Working,Organization
-11,Commuting,Organization
+rank,activity,category,hours
+1,Socializing,Experience oriented,1.12
+2,Relaxing & screens,Experience oriented,2.59
+3,Eating,Experience oriented,1.60
+4,Exercising,Experience oriented,0.42
+5,Preparing food,Food provision,0.92
+6,Caring for children,Somatic maintenance,0.29
+7,Housework,Maintenance of surroundings,0.75
+8,Working,Organization,2.60
+9,Commuting,Organization,0.90
