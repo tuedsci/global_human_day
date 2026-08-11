@@ -60,7 +60,7 @@
       <div class="chapter">The day at a glance</div>
       <h2>One day, measured</h2>
       <div class="kpi-grid" id="kpi-grid"></div>
-      <p style="margin-top:22px; font-size:14px">Computed from real data: <em>The Global Human Day</em> (Fajzel, Galbraith et al., PNAS 2023) &mdash; a population-weighted composite of national time-use surveys across 199 countries.</p>
+      <p style="margin-top:22px; font-size:14px">Computed from real data: <em>The Global Human Day</em> (Fajzel, Galbraith et al., PNAS 2023) &mdash; a population-weighted composite of national time-use surveys, extended to all 199 countries.</p>
       <p style="margin-top:14px; font-size:13px; color:var(--muted)">Every chart is tagged for honesty:
         <span class="prov prov-data">Computed from data</span> derived from that dataset,
         <span class="prov prov-cited">Cited source</span> quoted from a paper or agency, or
@@ -126,15 +126,19 @@
       <div class="chapter">A closer look</div>
       <h2>But your fitness tracker disagrees</h2>
       <p>That nine-hour figure comes from <span class="hl">diaries</span> &mdash; people
-      describing their own day. Diaries count time spent <em>in bed</em>, asleep or not, and
-      our global average also includes children, who sleep longer than adults. Measure grown-ups
-      with a <span class="hl">wearable</span> instead &mdash; 11 million nights across 47
-      countries &mdash; and actual sleep averages closer to <span class="hl">7.5 hours</span>.</p>
+      describing their own day &mdash; and two things lift it. First, the global average folds
+      in <span class="hl">children</span>, who sleep far more than adults: in the
+      <em>growing-up</em> view later, the diary day slides from about 13 hours in infancy toward
+      7.5 by age 17. But that only trims the average a little, because most of us are adults.
+      The larger reason is the second: diaries count time spent <em>in bed</em>, asleep or not.
+      Measure grown-ups directly with a <span class="hl">wearable</span> &mdash; 11 million nights
+      across 47 countries &mdash; and actual sleep averages closer to
+      <span class="hl">7.5 hours</span>.</p>
       <figure>
         <div class="chart" id="sleep-compare"></div>
         <figcaption class="cap-multi"><span class="prov prov-mixed">Computed + cited</span><br>Self-reported (PNAS global day, all ages) vs wearable-measured sleep (adults 18+).<br>Sources: PNAS 2023; global wearables study.</figcaption>
       </figure>
-      <blockquote class="insight">Sleep is still our most universal activity &mdash; but the exact number depends on how you measure it: about <strong>9 hours</strong> by diary, <strong>7.5</strong> by wearable for adults.</blockquote>
+      <blockquote class="insight">Sleep is still our most universal activity &mdash; but the exact number depends on <strong>who you count and how you measure it</strong>: about <strong>9 hours</strong> by diary across all ages, <strong>7.5</strong> by wearable for adults.</blockquote>
     </div>
   </section>
 
@@ -150,7 +154,7 @@
       across cities, incomes, and even centuries.</p>
       <figure>
         <div class="chart" id="marchetti"></div>
-        <figcaption><span class="prov prov-mixed">Computed + cited</span><br>Human-transportation time (PNAS global day) against the ~1-hour travel-time budget (Marchetti / Zahavi).</figcaption>
+        <figcaption class="cap-multi"><span class="prov prov-mixed">Computed + cited</span><br>Human-transportation time (PNAS global day) against the ~1-hour travel-time budget (Marchetti / Zahavi).</figcaption>
       </figure>
       <blockquote class="insight">Across cities, incomes, and even centuries, people travel about <strong>one hour a day</strong> &mdash; our global <strong>0.9h</strong> lands right on it. Faster transport doesn't buy us time; <strong>we just travel farther</strong>.</blockquote>
     </div>
@@ -161,7 +165,7 @@
     <div class="cb-inner">
       <span class="cb-num">03</span>
       <h2 class="cb-title">What divides us</h2>
-      <p class="cb-sub">The same 24 hours, split very differently by place, wealth, and sex.</p>
+      <p class="cb-sub">The same 24 hours, split by place, wealth, and age &mdash; then by the line between paid and unpaid work, and between women and men.</p>
     </div>
   </section>
 
@@ -180,18 +184,64 @@
     </div>
   </section>
 
-  <!-- 7. Income gradient -->
-  <section id="income-scene" class="scene">
+  <!-- Income scatter (country by country) -->
+  <section id="income-scatter-scene" class="scene">
     <div class="inner">
-      <div class="chapter">The gradient</div>
-      <h2>What money buys is time</h2>
-      <p>Sort the world's countries by income and a gradient emerges. As nations get richer, the hours freed from <span class="hl">growing and preparing food</span> don't turn into more rest &mdash; they flow into leisure, learning, and building the physical world. Toggle categories to trace each one.</p>
-      <div class="controls" id="income-controls"></div>
+      <div class="chapter">What money buys is time</div>
+      <h2>Every nation on one axis: money</h2>
+      <p>Line up the world's countries by income and a pattern appears. Each dot below is a
+      <span class="hl">country</span>, placed by <span class="hl">GDP per capita</span> (log scale),
+      sized by population, and colored by continent.</p>
+      <blockquote class="insight">Income reshapes the day in one clear trade: the hours it frees
+      from <strong>growing and preparing food</strong> flow into <strong>leisure and
+      building</strong> &mdash; while the body's needs, like <strong>sleep and self-care</strong>,
+      barely move. Money doesn't buy more rest; it buys a different kind of day.</blockquote>
+      <p>Pick an activity to see how each one tracks income.</p>
+      <div class="controls" id="income-scatter-controls"></div>
       <figure>
-        <div class="chart" id="income"></div>
-        <figcaption class="cap-multi"><span class="prov prov-data">Computed from data</span><br>Hours per day by activity across GDP-per-capita groups (population-weighted).<br>Source: Global Human Day + IMF.</figcaption>
+        <div class="chart" id="income-scatter"></div>
+        <figcaption class="cap-multi"><span class="prov prov-data">Computed from data</span><br>Each dot a country: GDP per capita (log scale) vs hours per day on the selected activity.<br>Source: The Global Human Day + IMF (2020).</figcaption>
       </figure>
-      <blockquote class="insight">Richer countries don't rest more &mdash; hours freed from <strong>growing and preparing food</strong> flow into <strong>leisure and building</strong>. Time spent <strong>building the technosphere</strong> is small but climbs with income &mdash; then dips in the richest nations, which have less left to build (while the poorest lack the means to build at all).</blockquote>
+      <div class="readout" id="income-scatter-readout"></div>
+    </div>
+  </section>
+
+  <!-- Growing up -->
+  <section id="growingup-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">The day at every age</div>
+      <h2>How a day changes as we grow up</h2>
+      <p>Childhood has its own shape. Follow the average day from birth to 17 and one rhythm gives
+      way to another: <span class="hl">sleep</span> steadily recedes, <span class="hl">chores
+      and work</span> appear and climb, and <span class="hl">school</span> and free play fill the
+      years in between. (School &amp; study looks small &mdash; about two hours &mdash; because
+      it averages over every day of the year, holidays included, and counts study time alone;
+      it dips in the teens as fewer of the world's children stay in secondary school.)</p>
+      <figure>
+        <div class="chart" id="growingup"></div>
+        <figcaption class="cap-multi"><span class="prov prov-data">Computed from data</span><br>The average day at each age 0&ndash;17, population-weighted (the dataset's youth model).<br>Source: The Global Human Day, PNAS 2023.</figcaption>
+      </figure>
+      <blockquote class="insight">A newborn sleeps about <strong>13 hours</strong>; by 17 that's down to <strong>~7.5</strong>. In its place, <strong>chores and work</strong> grow from nothing to nearly <strong>3 hours</strong> a day.</blockquote>
+    </div>
+  </section>
+
+  <!-- Paid vs unpaid work -->
+  <section id="paidunpaid-scene" class="scene">
+    <div class="inner">
+      <div class="chapter">The work no one pays for</div>
+      <h2>Half of the world's work is unpaid</h2>
+      <p>Not every divide is between people &mdash; one of the day's sharpest runs between two
+      kinds of <span class="hl">work</span>: what earns a wage and what doesn't. Strip the day
+      down to productive effort and only part of it is paid. Growing food, making things and
+      running commerce are mostly <span class="hl">paid</span>; cooking, cleaning and caring for
+      others are almost entirely <span class="hl">unpaid</span>.
+      (These are per-person averages across the whole population &mdash; children and retirees
+      included &mdash; so a working adult does far more of both.)</p>
+      <figure>
+        <div class="chart" id="paidunpaid"></div>
+        <figcaption class="cap-multi"><span class="prov prov-data">Computed from data</span><br>Hours per day per activity, per-person averages across the whole population, split into paid (the economic component) and unpaid.<br>Source: The Global Human Day, PNAS 2023.</figcaption>
+      </figure>
+      <blockquote class="insight" id="paidunpaid-readout"></blockquote>
     </div>
   </section>
 
@@ -200,10 +250,10 @@
     <div class="inner">
       <div class="chapter">Whose day is it?</div>
       <h2>The average erases the biggest divide of all</h2>
-      <p>Pool everyone together and the day looks neutral. Split it by sex and it doesn't.
-      Around the world, the unpaid work that holds households together &mdash; cooking,
-      cleaning, and caring for others &mdash; falls overwhelmingly on <span class="hl">women</span>.
-      It is real work, but it goes unpaid and largely uncounted.</p>
+      <p>So who does all that unpaid work? Pool everyone together and the day looks neutral;
+      split it by sex and it doesn't. Around the world, the unpaid work that holds households
+      together &mdash; cooking, cleaning, and caring for others &mdash; falls overwhelmingly on
+      <span class="hl">women</span>: real work that goes unpaid and largely uncounted.</p>
       <figure>
         <div class="chart" id="gender"></div>
         <figcaption class="cap-multi"><span class="prov prov-cited">Cited source</span><br>Unpaid care &amp; domestic work per day, women vs men &mdash; worldwide.<br>Source: ILO / UN Women (SDG indicator 5.4.1).</figcaption>
@@ -259,7 +309,7 @@
       <div class="chapter">The close</div>
       <h2>This is how the world lives</h2>
       <p>Not in the extraordinary, but in the ordinary: sleeping, eating, caring, talking, and resting. At the scale of the whole species, the human day is dominated not by work or machines, but by the quiet, universal business of being alive.</p>
-      <blockquote class="insight">Of humanity's <strong>186 billion hours</strong> a day, the overwhelming share goes to simply <strong>being alive</strong> &mdash; and just <strong>48 minutes</strong> each to build and power the entire modern world.</blockquote>
+      <blockquote class="insight">Out of every <strong>24 hours</strong>, just <strong>48 minutes</strong> &mdash; about <strong>3%</strong> &mdash; goes to building and powering the entire modern world. The overwhelming rest goes to simply <strong>being alive</strong>.</blockquote>
       <div class="legend">
         <span><i style="background:var(--c-somatic)"></i> Somatic maintenance</span>
         <span><i style="background:var(--c-experience)"></i> Experience oriented</span>
@@ -296,6 +346,15 @@
       A few scenes add <span class="hl">separately-sourced context</span> &mdash; on sleep,
       travel, gender, and how activities feel &mdash; which come from different studies and
       populations, so they sit alongside the global day rather than being merged into it.</p>
+
+      <p><strong>How well do we know this?</strong> Direct time-use surveys exist for
+      <span class="hl">58 of the 199 countries</span>, but because they include the most
+      populous ones, they anchor about <span class="hl">70% of the world's people</span>; the
+      remaining countries are modeled from similar neighbors and from employment and demographic
+      data. Every one of the 24 activities also carries a published margin of error &mdash;
+      typically about <span class="hl">&plusmn;10%</span>, and tighter for the big constants
+      (sleep is 9.1h &plusmn; 0.4h). Read these hours as careful estimates with real
+      uncertainty, not exact counts.</p>
 
       <div class="refs">
         <div class="ref-group">

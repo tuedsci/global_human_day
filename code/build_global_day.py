@@ -41,6 +41,36 @@ GRAND = {
 }
 CONTINENT = {"AF": "Africa", "AM": "Americas", "AS": "Asia", "EU": "Europe", "ANZ": "Oceania"}
 
+# subcategories that are "work" (production/care), grouped into readable activities.
+# Personal travel, leisure, sleep, meals, self-care and schooling are NOT work, so excluded.
+WORK_MAP = {
+    "Food growth & collection": "Farming & fishing",
+    "Food processing": "Cooking & food prep",
+    "Food preparation": "Cooking & food prep",
+    "Inhabited environment": "Cleaning & home upkeep",
+    "Waste management": "Cleaning & home upkeep",
+    "Physical child care": "Caring for others",
+    "Health care": "Caring for others",
+    "Artifacts": "Making things",
+    "Buildings": "Building & infrastructure",
+    "Infrastructure": "Building & infrastructure",
+    "Allocation": "Admin, commerce & finance",
+    "Material transportation": "Moving goods",
+    "Materials": "Energy & materials",
+    "Energy": "Energy & materials",
+}
+
+# youth_model activity columns -> display groups (each youth row sums to 24h)
+GROWUP_GROUPS = {
+    "Sleep": ["sleep"],
+    "School & study": ["education"],
+    "Play, media & social": ["active_recreation", "social", "interactive", "passive", "religious"],
+    "Eating & self-care": ["meals", "hygiene_grooming", "moving_people"],
+    "Chores & work": ["growth_collection", "processing", "preparation", "material", "energy",
+                      "things", "buildings", "infrastructure", "inhabited", "waste", "childcare",
+                      "adultcare", "moving_things", "organization", "work_employed", "work_other", "unknown"],
+}
+
 
 def continent(region_code):
     if not isinstance(region_code, str):
@@ -140,6 +170,79 @@ def build_variability(ghd, ac, s2c):
     return var
 
 
+def build_paid_unpaid(ghd):
+    """Split each 'work' activity into paid (economic) vs unpaid (total - economic)."""
+    econ = pd.read_csv(GHD / "outputData" / "global_economic_activity.csv").set_index("Subcategory")["hoursPerDay"]
+    tot = ghd.set_index("Subcategory")["hoursPerDay"]
+    agg = {}
+    for sub, label in WORK_MAP.items():
+        r = agg.setdefault(label, {"paid": 0.0, "total": 0.0})
+        r["paid"] += float(econ.get(sub, 0.0))
+        r["total"] += float(tot.get(sub, 0.0))
+    rows = []
+    for label, v in agg.items():
+        unpaid = max(0.0, v["total"] - v["paid"])
+        rows.append({"activity": label, "paid": round(v["paid"], 3), "unpaid": round(unpaid, 3),
+                     "total": round(v["total"], 3),
+                     "unpaid_share": round(unpaid / v["total"] * 100, 1) if v["total"] else 0})
+    df = pd.DataFrame(rows).sort_values("unpaid_share", ascending=False)
+    df.to_csv(OUT / "paid_unpaid.csv", index=False)
+    return df
+
+
+def build_growing_up():
+    """Global day at each age 0-17, population-weighting the youth model across countries."""
+    ym = pd.read_csv(GHD / "inputData" / "youth_model.csv")
+    idcol = ym.columns[0]
+    parsed = ym[idcol].str.extract(r"\('([A-Za-z]{3})',\s*(\d+)\)")
+    ym["iso"] = parsed[0]
+    ym = ym.dropna(subset=["iso"])
+    ym["age"] = parsed[1].astype(int)
+    ym = ym[ym["age"] <= 17]
+    actcols = [c for c in ym.columns if c not in (idcol, "iso", "age")]
+    ym[actcols] = ym[actcols].fillna(0.0)
+
+    demo = pd.read_csv(GHD / "inputData" / "demography.csv")
+    demo = demo[demo["year"] == 2020]
+
+    rows = []
+    for a in range(18):
+        popmap = demo.set_index("countryISO3")[str(a)]
+        sub = ym[ym["age"] == a].copy()
+        sub["pop"] = sub["iso"].map(popmap).fillna(0.0)
+        totpop = sub["pop"].sum()
+        if totpop <= 0:
+            continue
+        for grp, cols in GROWUP_GROUPS.items():
+            gh = sub[[c for c in cols if c in sub.columns]].sum(axis=1)
+            wmean = float((gh * sub["pop"]).sum() / totpop)
+            rows.append({"age": a, "group": grp, "hours": round(wmean, 3)})
+    df = pd.DataFrame(rows)
+    df.to_csv(OUT / "growing_up.csv", index=False)
+    return df
+
+
+def build_country_income(ac):
+    """Per-country table for the income scatter: continent, GDP (2020), population, category hours."""
+    cc = ac.dropna(subset=["continent"]).groupby(
+        ["countryISO3", "continent", "Category"], as_index=False, observed=True).agg(
+        hours=("hoursPerDayCombined", "sum"), pop=("population", "first"))
+    gdp = pd.read_csv(GHD / "inputData" / "gdp_per_capita.csv", thousands=",")
+    gdp = gdp[["country_iso3", "2020"]].rename(columns={"country_iso3": "countryISO3", "2020": "gdp"}).dropna()
+    reg = pd.read_csv(GHD / "inputData" / "country_regions.csv")
+    names = (reg[["country_iso3", "country_name"]].drop_duplicates()
+             .rename(columns={"country_iso3": "countryISO3", "country_name": "country"}))
+    df = cc.merge(gdp, on="countryISO3").merge(names, on="countryISO3", how="left")
+    df["country"] = df["country"].fillna(df["countryISO3"])
+    df["gdp"] = df["gdp"].round(0)
+    df["hours"] = df["hours"].round(2)
+    df["pop"] = df["pop"].round(0)
+    df = df.rename(columns={"Category": "category"})
+    df[["countryISO3", "country", "continent", "gdp", "pop", "category", "hours"]].to_csv(
+        OUT / "country_income.csv", index=False)
+    return df
+
+
 def world_population(ac):
     demo = pd.read_csv(GHD / "inputData" / "demography.csv")
     d2020 = demo[demo["year"] == 2020]
@@ -196,6 +299,9 @@ def main():
     reg = build_regions(ac)
     inc, countries = build_income(ac)
     var = build_variability(ghd, ac, s2c)
+    paid_unpaid = build_paid_unpaid(ghd)
+    growing_up = build_growing_up()
+    country_income = build_country_income(ac)
     world_pop = world_population(ac)
     build_power, collb = build_kpis_summary(cats, grand, ghd, world_pop)
 
@@ -209,6 +315,13 @@ def main():
     report.append("income gradient head:\n" + inc.head(16).to_string(index=False))
     report.append("most variable subcategories:\n" + var.head(8).to_string(index=False))
     report.append("most universal subcategories:\n" + var.tail(6).to_string(index=False))
+    report.append(f"paid vs unpaid work: paid={paid_unpaid['paid'].sum():.2f}h  unpaid={paid_unpaid['unpaid'].sum():.2f}h\n"
+                  + paid_unpaid.to_string(index=False))
+    gu = growing_up.pivot(index="age", columns="group", values="hours")
+    report.append("growing up (day by age 0-17):\n" + gu.round(2).to_string())
+    nc = country_income["countryISO3"].nunique()
+    report.append(f"country income scatter: {nc} countries with GDP; "
+                  f"GDP range ${country_income['gdp'].min():,.0f}-${country_income['gdp'].max():,.0f}")
     (HERE / "docs").mkdir(exist_ok=True)
     (HERE / "docs" / "_build_report.txt").write_text("\n\n".join(report), encoding="utf-8")
     print("build complete")

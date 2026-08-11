@@ -1,0 +1,1473 @@
+countryISO3,country,continent,gdp,pop,category,hours
+ABW,Aruba,Americas,27575.0,101665.0,Deliberate neural restructuring,1.45
+ABW,Aruba,Americas,27575.0,101665.0,Experience oriented,6.13
+ABW,Aruba,Americas,27575.0,101665.0,Food provision,1.64
+ABW,Aruba,Americas,27575.0,101665.0,Maintenance of surroundings,1.43
+ABW,Aruba,Americas,27575.0,101665.0,Nonfood provision,0.08
+ABW,Aruba,Americas,27575.0,101665.0,Organization,2.39
+ABW,Aruba,Americas,27575.0,101665.0,Somatic maintenance,10.31
+ABW,Aruba,Americas,27575.0,101665.0,Technosphere modification,0.54
+AFG,Afghanistan,Asia,2266.0,36296111.0,Deliberate neural restructuring,1.62
+AFG,Afghanistan,Asia,2266.0,36296111.0,Experience oriented,6.32
+AFG,Afghanistan,Asia,2266.0,36296111.0,Food provision,2.12
+AFG,Afghanistan,Asia,2266.0,36296111.0,Maintenance of surroundings,0.68
+AFG,Afghanistan,Asia,2266.0,36296111.0,Nonfood provision,0.06
+AFG,Afghanistan,Asia,2266.0,36296111.0,Organization,1.74
+AFG,Afghanistan,Asia,2266.0,36296111.0,Somatic maintenance,11.02
+AFG,Afghanistan,Asia,2266.0,36296111.0,Technosphere modification,0.45
+AGO,Angola,Africa,6571.0,31825299.0,Deliberate neural restructuring,2.39
+AGO,Angola,Africa,6571.0,31825299.0,Experience oriented,5.43
+AGO,Angola,Africa,6571.0,31825299.0,Food provision,1.89
+AGO,Angola,Africa,6571.0,31825299.0,Maintenance of surroundings,0.72
+AGO,Angola,Africa,6571.0,31825299.0,Nonfood provision,0.18
+AGO,Angola,Africa,6571.0,31825299.0,Organization,1.99
+AGO,Angola,Africa,6571.0,31825299.0,Somatic maintenance,10.93
+AGO,Angola,Africa,6571.0,31825299.0,Technosphere modification,0.47
+ALB,Albania,Europe,13478.0,2896307.0,Deliberate neural restructuring,1.1
+ALB,Albania,Europe,13478.0,2896307.0,Experience oriented,6.85
+ALB,Albania,Europe,13478.0,2896307.0,Food provision,1.96
+ALB,Albania,Europe,13478.0,2896307.0,Maintenance of surroundings,0.84
+ALB,Albania,Europe,13478.0,2896307.0,Nonfood provision,0.09
+ALB,Albania,Europe,13478.0,2896307.0,Organization,1.83
+ALB,Albania,Europe,13478.0,2896307.0,Somatic maintenance,10.62
+ALB,Albania,Europe,13478.0,2896307.0,Technosphere modification,0.71
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Deliberate neural restructuring,1.4
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Experience oriented,7.36
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Food provision,1.28
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Maintenance of surroundings,0.87
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Nonfood provision,0.07
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Organization,1.77
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Somatic maintenance,10.68
+ARE,United Arab Emirates,Asia,55694.0,9770526.0,Technosphere modification,0.56
+ARG,Argentina,Americas,19671.0,44780675.0,Deliberate neural restructuring,1.22
+ARG,Argentina,Americas,19671.0,44780675.0,Experience oriented,7.14
+ARG,Argentina,Americas,19671.0,44780675.0,Food provision,0.83
+ARG,Argentina,Americas,19671.0,44780675.0,Maintenance of surroundings,0.73
+ARG,Argentina,Americas,19671.0,44780675.0,Nonfood provision,0.06
+ARG,Argentina,Americas,19671.0,44780675.0,Organization,2.87
+ARG,Argentina,Americas,19671.0,44780675.0,Somatic maintenance,10.27
+ARG,Argentina,Americas,19671.0,44780675.0,Technosphere modification,0.9
+ARM,Armenia,Asia,12571.0,2925559.0,Deliberate neural restructuring,1.46
+ARM,Armenia,Asia,12571.0,2925559.0,Experience oriented,7.38
+ARM,Armenia,Asia,12571.0,2925559.0,Food provision,1.42
+ARM,Armenia,Asia,12571.0,2925559.0,Maintenance of surroundings,0.82
+ARM,Armenia,Asia,12571.0,2925559.0,Nonfood provision,0.12
+ARM,Armenia,Asia,12571.0,2925559.0,Organization,1.72
+ARM,Armenia,Asia,12571.0,2925559.0,Somatic maintenance,10.73
+ARM,Armenia,Asia,12571.0,2925559.0,Technosphere modification,0.36
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Deliberate neural restructuring,1.45
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Experience oriented,6.07
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Food provision,1.81
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Maintenance of surroundings,1.3
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Nonfood provision,0.11
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Organization,2.16
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Somatic maintenance,10.33
+ATG,Antigua and Barbuda,Americas,17649.0,97115.0,Technosphere modification,0.76
+AUS,Australia,Oceania,48990.0,21332293.0,Deliberate neural restructuring,1.08
+AUS,Australia,Oceania,48990.0,21332293.0,Experience oriented,6.99
+AUS,Australia,Oceania,48990.0,21332293.0,Food provision,0.94
+AUS,Australia,Oceania,48990.0,21332293.0,Maintenance of surroundings,1.03
+AUS,Australia,Oceania,48990.0,21332293.0,Nonfood provision,0.09
+AUS,Australia,Oceania,48990.0,21332293.0,Organization,2.71
+AUS,Australia,Oceania,48990.0,21332293.0,Somatic maintenance,10.43
+AUS,Australia,Oceania,48990.0,21332293.0,Technosphere modification,0.76
+AUT,Austria,Europe,52343.0,8453501.0,Deliberate neural restructuring,0.95
+AUT,Austria,Europe,52343.0,8453501.0,Experience oriented,6.95
+AUT,Austria,Europe,52343.0,8453501.0,Food provision,1.11
+AUT,Austria,Europe,52343.0,8453501.0,Maintenance of surroundings,1.21
+AUT,Austria,Europe,52343.0,8453501.0,Nonfood provision,0.06
+AUT,Austria,Europe,52343.0,8453501.0,Organization,2.62
+AUT,Austria,Europe,52343.0,8453501.0,Somatic maintenance,10.16
+AUT,Austria,Europe,52343.0,8453501.0,Technosphere modification,0.94
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Deliberate neural restructuring,1.46
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Experience oriented,7.38
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Food provision,1.45
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Maintenance of surroundings,0.83
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Nonfood provision,0.14
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Organization,1.68
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Somatic maintenance,10.66
+AZE,Azerbaijan,Asia,13680.0,10047719.0,Technosphere modification,0.4
+BDI,Burundi,Africa,720.0,9844301.0,Deliberate neural restructuring,1.21
+BDI,Burundi,Africa,720.0,9844301.0,Experience oriented,6.55
+BDI,Burundi,Africa,720.0,9844301.0,Food provision,2.68
+BDI,Burundi,Africa,720.0,9844301.0,Maintenance of surroundings,0.84
+BDI,Burundi,Africa,720.0,9844301.0,Nonfood provision,0.11
+BDI,Burundi,Africa,720.0,9844301.0,Organization,1.72
+BDI,Burundi,Africa,720.0,9844301.0,Somatic maintenance,10.63
+BDI,Burundi,Africa,720.0,9844301.0,Technosphere modification,0.26
+BEL,Belgium,Europe,48436.0,10938735.0,Deliberate neural restructuring,1.06
+BEL,Belgium,Europe,48436.0,10938735.0,Experience oriented,7.76
+BEL,Belgium,Europe,48436.0,10938735.0,Food provision,0.92
+BEL,Belgium,Europe,48436.0,10938735.0,Maintenance of surroundings,0.98
+BEL,Belgium,Europe,48436.0,10938735.0,Nonfood provision,0.03
+BEL,Belgium,Europe,48436.0,10938735.0,Organization,2.46
+BEL,Belgium,Europe,48436.0,10938735.0,Somatic maintenance,10.22
+BEL,Belgium,Europe,48436.0,10938735.0,Technosphere modification,0.57
+BEN,Benin,Africa,3258.0,8902134.0,Deliberate neural restructuring,1.44
+BEN,Benin,Africa,3258.0,8902134.0,Experience oriented,6.34
+BEN,Benin,Africa,3258.0,8902134.0,Food provision,1.76
+BEN,Benin,Africa,3258.0,8902134.0,Maintenance of surroundings,0.63
+BEN,Benin,Africa,3258.0,8902134.0,Nonfood provision,0.19
+BEN,Benin,Africa,3258.0,8902134.0,Organization,2.1
+BEN,Benin,Africa,3258.0,8902134.0,Somatic maintenance,11.17
+BEN,Benin,Africa,3258.0,8902134.0,Technosphere modification,0.36
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Deliberate neural restructuring,1.53
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Experience oriented,7.11
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Food provision,1.3
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Maintenance of surroundings,0.64
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Nonfood provision,0.5
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Organization,1.98
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Somatic maintenance,10.34
+BFA,Burkina Faso,Africa,2145.0,17586029.0,Technosphere modification,0.6
+BGD,Bangladesh,Asia,5031.0,159685421.0,Deliberate neural restructuring,1.59
+BGD,Bangladesh,Asia,5031.0,159685421.0,Experience oriented,6.32
+BGD,Bangladesh,Asia,5031.0,159685421.0,Food provision,2.12
+BGD,Bangladesh,Asia,5031.0,159685421.0,Maintenance of surroundings,0.73
+BGD,Bangladesh,Asia,5031.0,159685421.0,Nonfood provision,0.06
+BGD,Bangladesh,Asia,5031.0,159685421.0,Organization,1.61
+BGD,Bangladesh,Asia,5031.0,159685421.0,Somatic maintenance,11.04
+BGD,Bangladesh,Asia,5031.0,159685421.0,Technosphere modification,0.52
+BGR,Bulgaria,Europe,22577.0,7524084.0,Deliberate neural restructuring,0.65
+BGR,Bulgaria,Europe,22577.0,7524084.0,Experience oriented,6.71
+BGR,Bulgaria,Europe,22577.0,7524084.0,Food provision,1.94
+BGR,Bulgaria,Europe,22577.0,7524084.0,Maintenance of surroundings,1.36
+BGR,Bulgaria,Europe,22577.0,7524084.0,Nonfood provision,0.1
+BGR,Bulgaria,Europe,22577.0,7524084.0,Organization,2.08
+BGR,Bulgaria,Europe,22577.0,7524084.0,Somatic maintenance,10.22
+BGR,Bulgaria,Europe,22577.0,7524084.0,Technosphere modification,0.95
+BHR,Bahrain,Asia,46227.0,1641164.0,Deliberate neural restructuring,1.4
+BHR,Bahrain,Asia,46227.0,1641164.0,Experience oriented,7.36
+BHR,Bahrain,Asia,46227.0,1641164.0,Food provision,1.28
+BHR,Bahrain,Asia,46227.0,1641164.0,Maintenance of surroundings,0.87
+BHR,Bahrain,Asia,46227.0,1641164.0,Nonfood provision,0.07
+BHR,Bahrain,Asia,46227.0,1641164.0,Organization,1.77
+BHR,Bahrain,Asia,46227.0,1641164.0,Somatic maintenance,10.68
+BHR,Bahrain,Asia,46227.0,1641164.0,Technosphere modification,0.56
+BHS,Bahamas,Americas,31422.0,389486.0,Deliberate neural restructuring,1.45
+BHS,Bahamas,Americas,31422.0,389486.0,Experience oriented,6.07
+BHS,Bahamas,Americas,31422.0,389486.0,Food provision,1.81
+BHS,Bahamas,Americas,31422.0,389486.0,Maintenance of surroundings,1.3
+BHS,Bahamas,Americas,31422.0,389486.0,Nonfood provision,0.11
+BHS,Bahamas,Americas,31422.0,389486.0,Organization,2.16
+BHS,Bahamas,Americas,31422.0,389486.0,Somatic maintenance,10.33
+BHS,Bahamas,Americas,31422.0,389486.0,Technosphere modification,0.76
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Deliberate neural restructuring,0.89
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Experience oriented,7.28
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Food provision,1.46
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Maintenance of surroundings,1.1
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Nonfood provision,0.15
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Organization,2.31
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Somatic maintenance,10.17
+BIH,Bosnia and Herzegovina,Europe,14263.0,3300998.0,Technosphere modification,0.66
+BLR,Belarus,Europe,19136.0,9445638.0,Deliberate neural restructuring,0.88
+BLR,Belarus,Europe,19136.0,9445638.0,Experience oriented,6.08
+BLR,Belarus,Europe,19136.0,9445638.0,Food provision,1.7
+BLR,Belarus,Europe,19136.0,9445638.0,Maintenance of surroundings,1.01
+BLR,Belarus,Europe,19136.0,9445638.0,Nonfood provision,0.21
+BLR,Belarus,Europe,19136.0,9445638.0,Organization,2.37
+BLR,Belarus,Europe,19136.0,9445638.0,Somatic maintenance,10.86
+BLR,Belarus,Europe,19136.0,9445638.0,Technosphere modification,0.89
+BLZ,Belize,Americas,5731.0,390351.0,Deliberate neural restructuring,1.33
+BLZ,Belize,Americas,5731.0,390351.0,Experience oriented,6.1
+BLZ,Belize,Americas,5731.0,390351.0,Food provision,1.53
+BLZ,Belize,Americas,5731.0,390351.0,Maintenance of surroundings,1.22
+BLZ,Belize,Americas,5731.0,390351.0,Nonfood provision,0.13
+BLZ,Belize,Americas,5731.0,390351.0,Organization,2.71
+BLZ,Belize,Americas,5731.0,390351.0,Somatic maintenance,10.4
+BLZ,Belize,Americas,5731.0,390351.0,Technosphere modification,0.58
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Deliberate neural restructuring,1.15
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Experience oriented,7.06
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Food provision,1.41
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Maintenance of surroundings,0.71
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Nonfood provision,0.17
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Organization,2.48
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Somatic maintenance,10.21
+BOL,Bolivia (Plurinational State of),Americas,7909.0,11513102.0,Technosphere modification,0.81
+BRA,Brazil,Americas,14140.0,184833335.0,Deliberate neural restructuring,1.17
+BRA,Brazil,Americas,14140.0,184833335.0,Experience oriented,6.88
+BRA,Brazil,Americas,14140.0,184833335.0,Food provision,1.08
+BRA,Brazil,Americas,14140.0,184833335.0,Maintenance of surroundings,0.82
+BRA,Brazil,Americas,14140.0,184833335.0,Nonfood provision,0.07
+BRA,Brazil,Americas,14140.0,184833335.0,Organization,2.75
+BRA,Brazil,Americas,14140.0,184833335.0,Somatic maintenance,10.41
+BRA,Brazil,Americas,14140.0,184833335.0,Technosphere modification,0.81
+BRB,Barbados,Americas,12847.0,287021.0,Deliberate neural restructuring,1.45
+BRB,Barbados,Americas,12847.0,287021.0,Experience oriented,6.07
+BRB,Barbados,Americas,12847.0,287021.0,Food provision,1.81
+BRB,Barbados,Americas,12847.0,287021.0,Maintenance of surroundings,1.3
+BRB,Barbados,Americas,12847.0,287021.0,Nonfood provision,0.11
+BRB,Barbados,Americas,12847.0,287021.0,Organization,2.16
+BRB,Barbados,Americas,12847.0,287021.0,Somatic maintenance,10.33
+BRB,Barbados,Americas,12847.0,287021.0,Technosphere modification,0.76
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Deliberate neural restructuring,1.18
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Experience oriented,6.84
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Food provision,0.92
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Maintenance of surroundings,0.72
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Nonfood provision,0.27
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Organization,2.88
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Somatic maintenance,10.49
+BRN,Brunei Darussalam,Asia,59124.0,433296.0,Technosphere modification,0.68
+BTN,Bhutan,Asia,11432.0,763094.0,Deliberate neural restructuring,1.63
+BTN,Bhutan,Asia,11432.0,763094.0,Experience oriented,6.33
+BTN,Bhutan,Asia,11432.0,763094.0,Food provision,2.46
+BTN,Bhutan,Asia,11432.0,763094.0,Maintenance of surroundings,0.71
+BTN,Bhutan,Asia,11432.0,763094.0,Nonfood provision,0.11
+BTN,Bhutan,Asia,11432.0,763094.0,Organization,1.43
+BTN,Bhutan,Asia,11432.0,763094.0,Somatic maintenance,11.02
+BTN,Bhutan,Asia,11432.0,763094.0,Technosphere modification,0.33
+BWA,Botswana,Africa,16013.0,2303703.0,Deliberate neural restructuring,1.38
+BWA,Botswana,Africa,16013.0,2303703.0,Experience oriented,6.77
+BWA,Botswana,Africa,16013.0,2303703.0,Food provision,1.16
+BWA,Botswana,Africa,16013.0,2303703.0,Maintenance of surroundings,0.96
+BWA,Botswana,Africa,16013.0,2303703.0,Nonfood provision,0.14
+BWA,Botswana,Africa,16013.0,2303703.0,Organization,2.13
+BWA,Botswana,Africa,16013.0,2303703.0,Somatic maintenance,11.17
+BWA,Botswana,Africa,16013.0,2303703.0,Technosphere modification,0.31
+CAF,Central African Republic,Africa,928.0,4745179.0,Deliberate neural restructuring,2.39
+CAF,Central African Republic,Africa,928.0,4745179.0,Experience oriented,5.43
+CAF,Central African Republic,Africa,928.0,4745179.0,Food provision,1.89
+CAF,Central African Republic,Africa,928.0,4745179.0,Maintenance of surroundings,0.72
+CAF,Central African Republic,Africa,928.0,4745179.0,Nonfood provision,0.18
+CAF,Central African Republic,Africa,928.0,4745179.0,Organization,1.99
+CAF,Central African Republic,Africa,928.0,4745179.0,Somatic maintenance,10.93
+CAF,Central African Republic,Africa,928.0,4745179.0,Technosphere modification,0.47
+CAN,Canada,Americas,46184.0,36026668.0,Deliberate neural restructuring,0.96
+CAN,Canada,Americas,46184.0,36026668.0,Experience oriented,6.89
+CAN,Canada,Americas,46184.0,36026668.0,Food provision,1.0
+CAN,Canada,Americas,46184.0,36026668.0,Maintenance of surroundings,0.76
+CAN,Canada,Americas,46184.0,36026668.0,Nonfood provision,0.07
+CAN,Canada,Americas,46184.0,36026668.0,Organization,3.04
+CAN,Canada,Americas,46184.0,36026668.0,Somatic maintenance,10.55
+CAN,Canada,Americas,46184.0,36026668.0,Technosphere modification,0.71
+CHE,Switzerland,Europe,69079.0,8591361.0,Deliberate neural restructuring,0.88
+CHE,Switzerland,Europe,69079.0,8591361.0,Experience oriented,7.67
+CHE,Switzerland,Europe,69079.0,8591361.0,Food provision,0.9
+CHE,Switzerland,Europe,69079.0,8591361.0,Maintenance of surroundings,1.04
+CHE,Switzerland,Europe,69079.0,8591361.0,Nonfood provision,0.02
+CHE,Switzerland,Europe,69079.0,8591361.0,Organization,2.6
+CHE,Switzerland,Europe,69079.0,8591361.0,Somatic maintenance,10.16
+CHE,Switzerland,Europe,69079.0,8591361.0,Technosphere modification,0.71
+CHL,Chile,Americas,22150.0,18952035.0,Deliberate neural restructuring,1.28
+CHL,Chile,Americas,22150.0,18952035.0,Experience oriented,7.11
+CHL,Chile,Americas,22150.0,18952035.0,Food provision,1.02
+CHL,Chile,Americas,22150.0,18952035.0,Maintenance of surroundings,0.72
+CHL,Chile,Americas,22150.0,18952035.0,Nonfood provision,0.17
+CHL,Chile,Americas,22150.0,18952035.0,Organization,2.65
+CHL,Chile,Americas,22150.0,18952035.0,Somatic maintenance,10.26
+CHL,Chile,Americas,22150.0,18952035.0,Technosphere modification,0.79
+CHN,China,Asia,16297.0,1329915177.0,Deliberate neural restructuring,0.84
+CHN,China,Asia,16297.0,1329915177.0,Experience oriented,6.19
+CHN,China,Asia,16297.0,1329915177.0,Food provision,2.49
+CHN,China,Asia,16297.0,1329915177.0,Maintenance of surroundings,0.6
+CHN,China,Asia,16297.0,1329915177.0,Nonfood provision,0.17
+CHN,China,Asia,16297.0,1329915177.0,Organization,2.3
+CHN,China,Asia,16297.0,1329915177.0,Somatic maintenance,10.61
+CHN,China,Asia,16297.0,1329915177.0,Technosphere modification,0.82
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Deliberate neural restructuring,1.54
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Experience oriented,7.04
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Food provision,1.88
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Maintenance of surroundings,0.65
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Nonfood provision,0.09
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Organization,2.12
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Somatic maintenance,10.37
+CIV,Côte d’Ivoire,Africa,5086.0,25716554.0,Technosphere modification,0.3
+CMR,Cameroon,Africa,3457.0,25876387.0,Deliberate neural restructuring,2.39
+CMR,Cameroon,Africa,3457.0,25876387.0,Experience oriented,5.43
+CMR,Cameroon,Africa,3457.0,25876387.0,Food provision,1.89
+CMR,Cameroon,Africa,3457.0,25876387.0,Maintenance of surroundings,0.72
+CMR,Cameroon,Africa,3457.0,25876387.0,Nonfood provision,0.18
+CMR,Cameroon,Africa,3457.0,25876387.0,Organization,1.99
+CMR,Cameroon,Africa,3457.0,25876387.0,Somatic maintenance,10.93
+CMR,Cameroon,Africa,3457.0,25876387.0,Technosphere modification,0.47
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Deliberate neural restructuring,2.39
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Experience oriented,5.41
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Food provision,1.94
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Maintenance of surroundings,0.71
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Nonfood provision,0.18
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Organization,1.97
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Somatic maintenance,10.93
+COD,Democratic Republic of the Congo,Africa,1049.0,69020749.0,Technosphere modification,0.46
+COG,Congo,Africa,3970.0,4145400.0,Deliberate neural restructuring,2.41
+COG,Congo,Africa,3970.0,4145400.0,Experience oriented,5.7
+COG,Congo,Africa,3970.0,4145400.0,Food provision,1.04
+COG,Congo,Africa,3970.0,4145400.0,Maintenance of surroundings,0.83
+COG,Congo,Africa,3970.0,4145400.0,Nonfood provision,0.11
+COG,Congo,Africa,3970.0,4145400.0,Organization,2.39
+COG,Congo,Africa,3970.0,4145400.0,Somatic maintenance,10.93
+COG,Congo,Africa,3970.0,4145400.0,Technosphere modification,0.6
+COL,Colombia,Americas,13578.0,50339443.0,Deliberate neural restructuring,1.24
+COL,Colombia,Americas,13578.0,50339443.0,Experience oriented,7.64
+COL,Colombia,Americas,13578.0,50339443.0,Food provision,1.31
+COL,Colombia,Americas,13578.0,50339443.0,Maintenance of surroundings,0.77
+COL,Colombia,Americas,13578.0,50339443.0,Nonfood provision,0.08
+COL,Colombia,Americas,13578.0,50339443.0,Organization,2.23
+COL,Colombia,Americas,13578.0,50339443.0,Somatic maintenance,9.92
+COL,Colombia,Americas,13578.0,50339443.0,Technosphere modification,0.8
+COM,Comoros,Africa,2889.0,759390.0,Deliberate neural restructuring,1.3
+COM,Comoros,Africa,2889.0,759390.0,Experience oriented,6.57
+COM,Comoros,Africa,2889.0,759390.0,Food provision,1.62
+COM,Comoros,Africa,2889.0,759390.0,Maintenance of surroundings,0.82
+COM,Comoros,Africa,2889.0,759390.0,Nonfood provision,0.05
+COM,Comoros,Africa,2889.0,759390.0,Organization,2.39
+COM,Comoros,Africa,2889.0,759390.0,Somatic maintenance,10.66
+COM,Comoros,Africa,2889.0,759390.0,Technosphere modification,0.58
+CPV,Cabo Verde,Africa,6090.0,549936.0,Deliberate neural restructuring,1.55
+CPV,Cabo Verde,Africa,6090.0,549936.0,Experience oriented,7.05
+CPV,Cabo Verde,Africa,6090.0,549936.0,Food provision,1.71
+CPV,Cabo Verde,Africa,6090.0,549936.0,Maintenance of surroundings,0.67
+CPV,Cabo Verde,Africa,6090.0,549936.0,Nonfood provision,0.17
+CPV,Cabo Verde,Africa,6090.0,549936.0,Organization,2.09
+CPV,Cabo Verde,Africa,6090.0,549936.0,Somatic maintenance,10.39
+CPV,Cabo Verde,Africa,6090.0,549936.0,Technosphere modification,0.36
+CRI,Costa Rica,Americas,18949.0,4949955.0,Deliberate neural restructuring,1.21
+CRI,Costa Rica,Americas,18949.0,4949955.0,Experience oriented,6.64
+CRI,Costa Rica,Americas,18949.0,4949955.0,Food provision,1.81
+CRI,Costa Rica,Americas,18949.0,4949955.0,Maintenance of surroundings,1.29
+CRI,Costa Rica,Americas,18949.0,4949955.0,Nonfood provision,0.11
+CRI,Costa Rica,Americas,18949.0,4949955.0,Organization,1.98
+CRI,Costa Rica,Americas,18949.0,4949955.0,Somatic maintenance,10.34
+CRI,Costa Rica,Americas,18949.0,4949955.0,Technosphere modification,0.61
+CYP,Cyprus,Asia,38019.0,1198574.0,Deliberate neural restructuring,1.42
+CYP,Cyprus,Asia,38019.0,1198574.0,Experience oriented,7.38
+CYP,Cyprus,Asia,38019.0,1198574.0,Food provision,1.07
+CYP,Cyprus,Asia,38019.0,1198574.0,Maintenance of surroundings,0.96
+CYP,Cyprus,Asia,38019.0,1198574.0,Nonfood provision,0.03
+CYP,Cyprus,Asia,38019.0,1198574.0,Organization,1.97
+CYP,Cyprus,Asia,38019.0,1198574.0,Somatic maintenance,10.72
+CYP,Cyprus,Asia,38019.0,1198574.0,Technosphere modification,0.43
+CZE,Czechia,Europe,38503.0,10689213.0,Deliberate neural restructuring,0.95
+CZE,Czechia,Europe,38503.0,10689213.0,Experience oriented,6.41
+CZE,Czechia,Europe,38503.0,10689213.0,Food provision,1.39
+CZE,Czechia,Europe,38503.0,10689213.0,Maintenance of surroundings,1.06
+CZE,Czechia,Europe,38503.0,10689213.0,Nonfood provision,0.2
+CZE,Czechia,Europe,38503.0,10689213.0,Organization,2.01
+CZE,Czechia,Europe,38503.0,10689213.0,Somatic maintenance,10.71
+CZE,Czechia,Europe,38503.0,10689213.0,Technosphere modification,1.28
+DEU,Germany,Europe,51260.0,80827001.0,Deliberate neural restructuring,0.76
+DEU,Germany,Europe,51260.0,80827001.0,Experience oriented,7.75
+DEU,Germany,Europe,51260.0,80827001.0,Food provision,0.83
+DEU,Germany,Europe,51260.0,80827001.0,Maintenance of surroundings,1.07
+DEU,Germany,Europe,51260.0,80827001.0,Nonfood provision,0.04
+DEU,Germany,Europe,51260.0,80827001.0,Organization,2.72
+DEU,Germany,Europe,51260.0,80827001.0,Somatic maintenance,10.05
+DEU,Germany,Europe,51260.0,80827001.0,Technosphere modification,0.78
+DJI,Djibouti,Africa,4831.0,973557.0,Deliberate neural restructuring,1.25
+DJI,Djibouti,Africa,4831.0,973557.0,Experience oriented,6.55
+DJI,Djibouti,Africa,4831.0,973557.0,Food provision,2.08
+DJI,Djibouti,Africa,4831.0,973557.0,Maintenance of surroundings,0.87
+DJI,Djibouti,Africa,4831.0,973557.0,Nonfood provision,0.1
+DJI,Djibouti,Africa,4831.0,973557.0,Organization,2.09
+DJI,Djibouti,Africa,4831.0,973557.0,Somatic maintenance,10.66
+DJI,Djibouti,Africa,4831.0,973557.0,Technosphere modification,0.37
+DNK,Denmark,Europe,55864.0,5771877.0,Deliberate neural restructuring,1.0
+DNK,Denmark,Europe,55864.0,5771877.0,Experience oriented,7.43
+DNK,Denmark,Europe,55864.0,5771877.0,Food provision,0.94
+DNK,Denmark,Europe,55864.0,5771877.0,Maintenance of surroundings,0.92
+DNK,Denmark,Europe,55864.0,5771877.0,Nonfood provision,0.03
+DNK,Denmark,Europe,55864.0,5771877.0,Organization,2.63
+DNK,Denmark,Europe,55864.0,5771877.0,Somatic maintenance,10.4
+DNK,Denmark,Europe,55864.0,5771877.0,Technosphere modification,0.65
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Deliberate neural restructuring,1.46
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Experience oriented,6.16
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Food provision,1.61
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Maintenance of surroundings,1.44
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Nonfood provision,0.07
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Organization,2.26
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Somatic maintenance,10.39
+DOM,Dominican Republic,Americas,17639.0,10738957.0,Technosphere modification,0.62
+DZA,Algeria,Africa,10534.0,41389174.0,Deliberate neural restructuring,1.42
+DZA,Algeria,Africa,10534.0,41389174.0,Experience oriented,7.39
+DZA,Algeria,Africa,10534.0,41389174.0,Food provision,1.3
+DZA,Algeria,Africa,10534.0,41389174.0,Maintenance of surroundings,0.76
+DZA,Algeria,Africa,10534.0,41389174.0,Nonfood provision,0.07
+DZA,Algeria,Africa,10534.0,41389174.0,Organization,1.58
+DZA,Algeria,Africa,10534.0,41389174.0,Somatic maintenance,10.96
+DZA,Algeria,Africa,10534.0,41389174.0,Technosphere modification,0.51
+ECU,Ecuador,Americas,10436.0,15951832.0,Deliberate neural restructuring,1.18
+ECU,Ecuador,Americas,10436.0,15951832.0,Experience oriented,7.04
+ECU,Ecuador,Americas,10436.0,15951832.0,Food provision,1.41
+ECU,Ecuador,Americas,10436.0,15951832.0,Maintenance of surroundings,0.74
+ECU,Ecuador,Americas,10436.0,15951832.0,Nonfood provision,0.08
+ECU,Ecuador,Americas,10436.0,15951832.0,Organization,2.57
+ECU,Ecuador,Americas,10436.0,15951832.0,Somatic maintenance,10.25
+ECU,Ecuador,Americas,10436.0,15951832.0,Technosphere modification,0.72
+EGY,Egypt,Africa,12124.0,100388076.0,Deliberate neural restructuring,1.51
+EGY,Egypt,Africa,12124.0,100388076.0,Experience oriented,7.46
+EGY,Egypt,Africa,12124.0,100388076.0,Food provision,1.59
+EGY,Egypt,Africa,12124.0,100388076.0,Maintenance of surroundings,0.74
+EGY,Egypt,Africa,12124.0,100388076.0,Nonfood provision,0.06
+EGY,Egypt,Africa,12124.0,100388076.0,Organization,1.66
+EGY,Egypt,Africa,12124.0,100388076.0,Somatic maintenance,10.44
+EGY,Egypt,Africa,12124.0,100388076.0,Technosphere modification,0.53
+ERI,Eritrea,Africa,1726.0,3497117.0,Deliberate neural restructuring,1.25
+ERI,Eritrea,Africa,1726.0,3497117.0,Experience oriented,6.55
+ERI,Eritrea,Africa,1726.0,3497117.0,Food provision,2.08
+ERI,Eritrea,Africa,1726.0,3497117.0,Maintenance of surroundings,0.87
+ERI,Eritrea,Africa,1726.0,3497117.0,Nonfood provision,0.1
+ERI,Eritrea,Africa,1726.0,3497117.0,Organization,2.09
+ERI,Eritrea,Africa,1726.0,3497117.0,Somatic maintenance,10.66
+ERI,Eritrea,Africa,1726.0,3497117.0,Technosphere modification,0.37
+ESP,Spain,Europe,36393.0,46931011.0,Deliberate neural restructuring,0.9
+ESP,Spain,Europe,36393.0,46931011.0,Experience oriented,7.38
+ESP,Spain,Europe,36393.0,46931011.0,Food provision,1.19
+ESP,Spain,Europe,36393.0,46931011.0,Maintenance of surroundings,1.02
+ESP,Spain,Europe,36393.0,46931011.0,Nonfood provision,0.03
+ESP,Spain,Europe,36393.0,46931011.0,Organization,2.53
+ESP,Spain,Europe,36393.0,46931011.0,Somatic maintenance,10.32
+ESP,Spain,Europe,36393.0,46931011.0,Technosphere modification,0.61
+EST,Estonia,Europe,35780.0,1332103.0,Deliberate neural restructuring,0.9
+EST,Estonia,Europe,35780.0,1332103.0,Experience oriented,7.12
+EST,Estonia,Europe,35780.0,1332103.0,Food provision,1.04
+EST,Estonia,Europe,35780.0,1332103.0,Maintenance of surroundings,0.99
+EST,Estonia,Europe,35780.0,1332103.0,Nonfood provision,0.11
+EST,Estonia,Europe,35780.0,1332103.0,Organization,2.49
+EST,Estonia,Europe,35780.0,1332103.0,Somatic maintenance,10.53
+EST,Estonia,Europe,35780.0,1332103.0,Technosphere modification,0.82
+ETH,Ethiopia,Africa,2757.0,95385793.0,Deliberate neural restructuring,1.14
+ETH,Ethiopia,Africa,2757.0,95385793.0,Experience oriented,6.73
+ETH,Ethiopia,Africa,2757.0,95385793.0,Food provision,2.23
+ETH,Ethiopia,Africa,2757.0,95385793.0,Maintenance of surroundings,0.93
+ETH,Ethiopia,Africa,2757.0,95385793.0,Nonfood provision,0.09
+ETH,Ethiopia,Africa,2757.0,95385793.0,Organization,1.81
+ETH,Ethiopia,Africa,2757.0,95385793.0,Somatic maintenance,10.63
+ETH,Ethiopia,Africa,2757.0,95385793.0,Technosphere modification,0.44
+FIN,Finland,Europe,47258.0,5365784.0,Deliberate neural restructuring,0.9
+FIN,Finland,Europe,47258.0,5365784.0,Experience oriented,7.84
+FIN,Finland,Europe,47258.0,5365784.0,Food provision,0.86
+FIN,Finland,Europe,47258.0,5365784.0,Maintenance of surroundings,1.02
+FIN,Finland,Europe,47258.0,5365784.0,Nonfood provision,0.05
+FIN,Finland,Europe,47258.0,5365784.0,Organization,2.26
+FIN,Finland,Europe,47258.0,5365784.0,Somatic maintenance,10.32
+FIN,Finland,Europe,47258.0,5365784.0,Technosphere modification,0.73
+FJI,Fiji,Asia,10964.0,889955.0,Deliberate neural restructuring,1.07
+FJI,Fiji,Asia,10964.0,889955.0,Experience oriented,6.81
+FJI,Fiji,Asia,10964.0,889955.0,Food provision,1.54
+FJI,Fiji,Asia,10964.0,889955.0,Maintenance of surroundings,0.56
+FJI,Fiji,Asia,10964.0,889955.0,Nonfood provision,0.09
+FJI,Fiji,Asia,10964.0,889955.0,Organization,2.57
+FJI,Fiji,Asia,10964.0,889955.0,Somatic maintenance,10.42
+FJI,Fiji,Asia,10964.0,889955.0,Technosphere modification,0.92
+FRA,France,Europe,43664.0,62879535.0,Deliberate neural restructuring,0.96
+FRA,France,Europe,43664.0,62879535.0,Experience oriented,7.63
+FRA,France,Europe,43664.0,62879535.0,Food provision,0.99
+FRA,France,Europe,43664.0,62879535.0,Maintenance of surroundings,1.01
+FRA,France,Europe,43664.0,62879535.0,Nonfood provision,0.03
+FRA,France,Europe,43664.0,62879535.0,Organization,2.5
+FRA,France,Europe,43664.0,62879535.0,Somatic maintenance,10.24
+FRA,France,Europe,43664.0,62879535.0,Technosphere modification,0.64
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Deliberate neural restructuring,1.07
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Experience oriented,6.81
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Food provision,1.54
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Maintenance of surroundings,0.56
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Nonfood provision,0.09
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Organization,2.57
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Somatic maintenance,10.42
+FSM,Micronesia (Federated States of),Asia,3266.0,113811.0,Technosphere modification,0.92
+GAB,Gabon,Africa,15139.0,2172578.0,Deliberate neural restructuring,2.39
+GAB,Gabon,Africa,15139.0,2172578.0,Experience oriented,5.43
+GAB,Gabon,Africa,15139.0,2172578.0,Food provision,1.89
+GAB,Gabon,Africa,15139.0,2172578.0,Maintenance of surroundings,0.72
+GAB,Gabon,Africa,15139.0,2172578.0,Nonfood provision,0.18
+GAB,Gabon,Africa,15139.0,2172578.0,Organization,1.99
+GAB,Gabon,Africa,15139.0,2172578.0,Somatic maintenance,10.93
+GAB,Gabon,Africa,15139.0,2172578.0,Technosphere modification,0.47
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Deliberate neural restructuring,1.0
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Experience oriented,7.35
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Food provision,0.89
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Maintenance of surroundings,0.87
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Nonfood provision,0.03
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Organization,2.79
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Somatic maintenance,10.44
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,41820.0,63459801.0,Technosphere modification,0.62
+GEO,Georgia,Asia,14141.0,3996762.0,Deliberate neural restructuring,1.45
+GEO,Georgia,Asia,14141.0,3996762.0,Experience oriented,7.38
+GEO,Georgia,Asia,14141.0,3996762.0,Food provision,1.44
+GEO,Georgia,Asia,14141.0,3996762.0,Maintenance of surroundings,0.85
+GEO,Georgia,Asia,14141.0,3996762.0,Nonfood provision,0.07
+GEO,Georgia,Asia,14141.0,3996762.0,Organization,1.73
+GEO,Georgia,Asia,14141.0,3996762.0,Somatic maintenance,10.71
+GEO,Georgia,Asia,14141.0,3996762.0,Technosphere modification,0.37
+GHA,Ghana,Africa,5396.0,26607641.0,Deliberate neural restructuring,1.61
+GHA,Ghana,Africa,5396.0,26607641.0,Experience oriented,7.36
+GHA,Ghana,Africa,5396.0,26607641.0,Food provision,1.73
+GHA,Ghana,Africa,5396.0,26607641.0,Maintenance of surroundings,0.66
+GHA,Ghana,Africa,5396.0,26607641.0,Nonfood provision,0.11
+GHA,Ghana,Africa,5396.0,26607641.0,Organization,2.13
+GHA,Ghana,Africa,5396.0,26607641.0,Somatic maintenance,10.05
+GHA,Ghana,Africa,5396.0,26607641.0,Technosphere modification,0.34
+GIN,Guinea,Africa,2469.0,12771246.0,Deliberate neural restructuring,1.55
+GIN,Guinea,Africa,2469.0,12771246.0,Experience oriented,7.05
+GIN,Guinea,Africa,2469.0,12771246.0,Food provision,1.71
+GIN,Guinea,Africa,2469.0,12771246.0,Maintenance of surroundings,0.67
+GIN,Guinea,Africa,2469.0,12771246.0,Nonfood provision,0.17
+GIN,Guinea,Africa,2469.0,12771246.0,Organization,2.09
+GIN,Guinea,Africa,2469.0,12771246.0,Somatic maintenance,10.39
+GIN,Guinea,Africa,2469.0,12771246.0,Technosphere modification,0.36
+GMB,Gambia,Africa,2157.0,1905020.0,Deliberate neural restructuring,1.54
+GMB,Gambia,Africa,2157.0,1905020.0,Experience oriented,7.05
+GMB,Gambia,Africa,2157.0,1905020.0,Food provision,1.33
+GMB,Gambia,Africa,2157.0,1905020.0,Maintenance of surroundings,0.67
+GMB,Gambia,Africa,2157.0,1905020.0,Nonfood provision,0.05
+GMB,Gambia,Africa,2157.0,1905020.0,Organization,2.45
+GMB,Gambia,Africa,2157.0,1905020.0,Somatic maintenance,10.39
+GMB,Gambia,Africa,2157.0,1905020.0,Technosphere modification,0.51
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Deliberate neural restructuring,1.55
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Experience oriented,7.05
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Food provision,1.71
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Maintenance of surroundings,0.67
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Nonfood provision,0.17
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Organization,2.09
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Somatic maintenance,10.39
+GNB,Guinea-Bissau,Africa,2225.0,1920917.0,Technosphere modification,0.36
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Deliberate neural restructuring,2.39
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Experience oriented,5.43
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Food provision,1.89
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Maintenance of surroundings,0.72
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Nonfood provision,0.18
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Organization,1.99
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Somatic maintenance,10.93
+GNQ,Equatorial Guinea,Africa,16862.0,1355982.0,Technosphere modification,0.47
+GRC,Greece,Europe,27251.0,10887640.0,Deliberate neural restructuring,0.9
+GRC,Greece,Europe,27251.0,10887640.0,Experience oriented,8.07
+GRC,Greece,Europe,27251.0,10887640.0,Food provision,1.43
+GRC,Greece,Europe,27251.0,10887640.0,Maintenance of surroundings,1.02
+GRC,Greece,Europe,27251.0,10887640.0,Nonfood provision,0.04
+GRC,Greece,Europe,27251.0,10887640.0,Organization,2.01
+GRC,Greece,Europe,27251.0,10887640.0,Somatic maintenance,10.14
+GRC,Greece,Europe,27251.0,10887640.0,Technosphere modification,0.41
+GRD,Grenada,Americas,14628.0,112002.0,Deliberate neural restructuring,1.45
+GRD,Grenada,Americas,14628.0,112002.0,Experience oriented,6.07
+GRD,Grenada,Americas,14628.0,112002.0,Food provision,1.81
+GRD,Grenada,Americas,14628.0,112002.0,Maintenance of surroundings,1.3
+GRD,Grenada,Americas,14628.0,112002.0,Nonfood provision,0.11
+GRD,Grenada,Americas,14628.0,112002.0,Organization,2.16
+GRD,Grenada,Americas,14628.0,112002.0,Somatic maintenance,10.33
+GRD,Grenada,Americas,14628.0,112002.0,Technosphere modification,0.76
+GTM,Guatemala,Americas,7861.0,16583079.0,Deliberate neural restructuring,1.44
+GTM,Guatemala,Americas,7861.0,16583079.0,Experience oriented,6.06
+GTM,Guatemala,Americas,7861.0,16583079.0,Food provision,1.93
+GTM,Guatemala,Americas,7861.0,16583079.0,Maintenance of surroundings,1.24
+GTM,Guatemala,Americas,7861.0,16583079.0,Nonfood provision,0.19
+GTM,Guatemala,Americas,7861.0,16583079.0,Organization,2.05
+GTM,Guatemala,Americas,7861.0,16583079.0,Somatic maintenance,10.27
+GTM,Guatemala,Americas,7861.0,16583079.0,Technosphere modification,0.81
+GUY,Guyana,Americas,18659.0,782775.0,Deliberate neural restructuring,1.15
+GUY,Guyana,Americas,18659.0,782775.0,Experience oriented,7.04
+GUY,Guyana,Americas,18659.0,782775.0,Food provision,1.31
+GUY,Guyana,Americas,18659.0,782775.0,Maintenance of surroundings,0.73
+GUY,Guyana,Americas,18659.0,782775.0,Nonfood provision,0.21
+GUY,Guyana,Americas,18659.0,782775.0,Organization,2.76
+GUY,Guyana,Americas,18659.0,782775.0,Somatic maintenance,10.21
+GUY,Guyana,Americas,18659.0,782775.0,Technosphere modification,0.59
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Deliberate neural restructuring,1.01
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Experience oriented,6.41
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Food provision,1.13
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Maintenance of surroundings,0.72
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Nonfood provision,0.01
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Organization,3.49
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Somatic maintenance,10.56
+HKG,"China, Hong Kong Special Administrative Region",Asia,56421.0,6924642.0,Technosphere modification,0.65
+HND,Honduras,Americas,5166.0,9746115.0,Deliberate neural restructuring,1.42
+HND,Honduras,Americas,5166.0,9746115.0,Experience oriented,6.04
+HND,Honduras,Americas,5166.0,9746115.0,Food provision,2.1
+HND,Honduras,Americas,5166.0,9746115.0,Maintenance of surroundings,1.31
+HND,Honduras,Americas,5166.0,9746115.0,Nonfood provision,0.1
+HND,Honduras,Americas,5166.0,9746115.0,Organization,2.12
+HND,Honduras,Americas,5166.0,9746115.0,Somatic maintenance,10.31
+HND,Honduras,Americas,5166.0,9746115.0,Technosphere modification,0.59
+HRV,Croatia,Europe,26274.0,4130299.0,Deliberate neural restructuring,0.95
+HRV,Croatia,Europe,26274.0,4130299.0,Experience oriented,7.32
+HRV,Croatia,Europe,26274.0,4130299.0,Food provision,1.29
+HRV,Croatia,Europe,26274.0,4130299.0,Maintenance of surroundings,1.16
+HRV,Croatia,Europe,26274.0,4130299.0,Nonfood provision,0.06
+HRV,Croatia,Europe,26274.0,4130299.0,Organization,2.42
+HRV,Croatia,Europe,26274.0,4130299.0,Somatic maintenance,10.19
+HRV,Croatia,Europe,26274.0,4130299.0,Technosphere modification,0.62
+HTI,Haiti,Americas,2764.0,10250922.0,Deliberate neural restructuring,1.45
+HTI,Haiti,Americas,2764.0,10250922.0,Experience oriented,6.04
+HTI,Haiti,Americas,2764.0,10250922.0,Food provision,2.05
+HTI,Haiti,Americas,2764.0,10250922.0,Maintenance of surroundings,1.3
+HTI,Haiti,Americas,2764.0,10250922.0,Nonfood provision,0.3
+HTI,Haiti,Americas,2764.0,10250922.0,Organization,2.09
+HTI,Haiti,Americas,2764.0,10250922.0,Somatic maintenance,10.34
+HTI,Haiti,Americas,2764.0,10250922.0,Technosphere modification,0.42
+HUN,Hungary,Europe,31310.0,9927380.0,Deliberate neural restructuring,1.03
+HUN,Hungary,Europe,31310.0,9927380.0,Experience oriented,7.04
+HUN,Hungary,Europe,31310.0,9927380.0,Food provision,1.42
+HUN,Hungary,Europe,31310.0,9927380.0,Maintenance of surroundings,1.14
+HUN,Hungary,Europe,31310.0,9927380.0,Nonfood provision,0.05
+HUN,Hungary,Europe,31310.0,9927380.0,Organization,2.14
+HUN,Hungary,Europe,31310.0,9927380.0,Somatic maintenance,10.5
+HUN,Hungary,Europe,31310.0,9927380.0,Technosphere modification,0.68
+IDN,Indonesia,Asia,11586.0,258383257.0,Deliberate neural restructuring,1.08
+IDN,Indonesia,Asia,11586.0,258383257.0,Experience oriented,6.82
+IDN,Indonesia,Asia,11586.0,258383257.0,Food provision,1.52
+IDN,Indonesia,Asia,11586.0,258383257.0,Maintenance of surroundings,0.58
+IDN,Indonesia,Asia,11586.0,258383257.0,Nonfood provision,0.11
+IDN,Indonesia,Asia,11586.0,258383257.0,Organization,2.61
+IDN,Indonesia,Asia,11586.0,258383257.0,Somatic maintenance,10.44
+IDN,Indonesia,Asia,11586.0,258383257.0,Technosphere modification,0.85
+IND,India,Asia,6125.0,1366417756.0,Deliberate neural restructuring,1.63
+IND,India,Asia,6125.0,1366417756.0,Experience oriented,6.37
+IND,India,Asia,6125.0,1366417756.0,Food provision,2.25
+IND,India,Asia,6125.0,1366417756.0,Maintenance of surroundings,0.71
+IND,India,Asia,6125.0,1366417756.0,Nonfood provision,0.08
+IND,India,Asia,6125.0,1366417756.0,Organization,1.4
+IND,India,Asia,6125.0,1366417756.0,Somatic maintenance,11.07
+IND,India,Asia,6125.0,1366417756.0,Technosphere modification,0.51
+IRL,Ireland,Europe,89477.0,4415871.0,Deliberate neural restructuring,1.11
+IRL,Ireland,Europe,89477.0,4415871.0,Experience oriented,7.64
+IRL,Ireland,Europe,89477.0,4415871.0,Food provision,0.86
+IRL,Ireland,Europe,89477.0,4415871.0,Maintenance of surroundings,0.73
+IRL,Ireland,Europe,89477.0,4415871.0,Nonfood provision,0.04
+IRL,Ireland,Europe,89477.0,4415871.0,Organization,2.23
+IRL,Ireland,Europe,89477.0,4415871.0,Somatic maintenance,10.59
+IRL,Ireland,Europe,89477.0,4415871.0,Technosphere modification,0.81
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Deliberate neural restructuring,0.93
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Experience oriented,7.31
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Food provision,1.25
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Maintenance of surroundings,0.87
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Nonfood provision,0.06
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Organization,1.97
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Somatic maintenance,10.87
+IRN,Iran (Islamic Republic of),Asia,12393.0,82913893.0,Technosphere modification,0.75
+IRQ,Iraq,Asia,9482.0,39309789.0,Deliberate neural restructuring,1.57
+IRQ,Iraq,Asia,9482.0,39309789.0,Experience oriented,6.98
+IRQ,Iraq,Asia,9482.0,39309789.0,Food provision,0.99
+IRQ,Iraq,Asia,9482.0,39309789.0,Maintenance of surroundings,1.0
+IRQ,Iraq,Asia,9482.0,39309789.0,Nonfood provision,0.07
+IRQ,Iraq,Asia,9482.0,39309789.0,Organization,1.29
+IRQ,Iraq,Asia,9482.0,39309789.0,Somatic maintenance,11.48
+IRQ,Iraq,Asia,9482.0,39309789.0,Technosphere modification,0.62
+ISL,Iceland,Europe,53052.0,339037.0,Deliberate neural restructuring,1.08
+ISL,Iceland,Europe,53052.0,339037.0,Experience oriented,7.38
+ISL,Iceland,Europe,53052.0,339037.0,Food provision,1.06
+ISL,Iceland,Europe,53052.0,339037.0,Maintenance of surroundings,0.91
+ISL,Iceland,Europe,53052.0,339037.0,Nonfood provision,0.04
+ISL,Iceland,Europe,53052.0,339037.0,Organization,2.64
+ISL,Iceland,Europe,53052.0,339037.0,Somatic maintenance,10.32
+ISL,Iceland,Europe,53052.0,339037.0,Technosphere modification,0.54
+ISR,Israel,Asia,38436.0,8243849.0,Deliberate neural restructuring,1.53
+ISR,Israel,Asia,38436.0,8243849.0,Experience oriented,7.42
+ISR,Israel,Asia,38436.0,8243849.0,Food provision,0.97
+ISR,Israel,Asia,38436.0,8243849.0,Maintenance of surroundings,0.87
+ISR,Israel,Asia,38436.0,8243849.0,Nonfood provision,0.03
+ISR,Israel,Asia,38436.0,8243849.0,Organization,1.91
+ISR,Israel,Asia,38436.0,8243849.0,Somatic maintenance,10.73
+ISR,Israel,Asia,38436.0,8243849.0,Technosphere modification,0.54
+ITA,Italy,Europe,38734.0,59325232.0,Deliberate neural restructuring,0.9
+ITA,Italy,Europe,38734.0,59325232.0,Experience oriented,7.06
+ITA,Italy,Europe,38734.0,59325232.0,Food provision,1.23
+ITA,Italy,Europe,38734.0,59325232.0,Maintenance of surroundings,1.32
+ITA,Italy,Europe,38734.0,59325232.0,Nonfood provision,0.04
+ITA,Italy,Europe,38734.0,59325232.0,Organization,2.59
+ITA,Italy,Europe,38734.0,59325232.0,Somatic maintenance,10.11
+ITA,Italy,Europe,38734.0,59325232.0,Technosphere modification,0.76
+JAM,Jamaica,Americas,9456.0,2948277.0,Deliberate neural restructuring,1.51
+JAM,Jamaica,Americas,9456.0,2948277.0,Experience oriented,6.02
+JAM,Jamaica,Americas,9456.0,2948277.0,Food provision,1.71
+JAM,Jamaica,Americas,9456.0,2948277.0,Maintenance of surroundings,1.31
+JAM,Jamaica,Americas,9456.0,2948277.0,Nonfood provision,0.16
+JAM,Jamaica,Americas,9456.0,2948277.0,Organization,2.35
+JAM,Jamaica,Americas,9456.0,2948277.0,Somatic maintenance,10.29
+JAM,Jamaica,Americas,9456.0,2948277.0,Technosphere modification,0.63
+JOR,Jordan,Asia,9769.0,10101697.0,Deliberate neural restructuring,1.43
+JOR,Jordan,Asia,9769.0,10101697.0,Experience oriented,7.34
+JOR,Jordan,Asia,9769.0,10101697.0,Food provision,1.05
+JOR,Jordan,Asia,9769.0,10101697.0,Maintenance of surroundings,1.01
+JOR,Jordan,Asia,9769.0,10101697.0,Nonfood provision,0.04
+JOR,Jordan,Asia,9769.0,10101697.0,Organization,1.99
+JOR,Jordan,Asia,9769.0,10101697.0,Somatic maintenance,10.71
+JOR,Jordan,Asia,9769.0,10101697.0,Technosphere modification,0.42
+JPN,Japan,Asia,40048.0,127763267.0,Deliberate neural restructuring,0.9
+JPN,Japan,Asia,40048.0,127763267.0,Experience oriented,7.23
+JPN,Japan,Asia,40048.0,127763267.0,Food provision,0.78
+JPN,Japan,Asia,40048.0,127763267.0,Maintenance of surroundings,0.93
+JPN,Japan,Asia,40048.0,127763267.0,Nonfood provision,0.03
+JPN,Japan,Asia,40048.0,127763267.0,Organization,2.76
+JPN,Japan,Asia,40048.0,127763267.0,Somatic maintenance,10.25
+JPN,Japan,Asia,40048.0,127763267.0,Technosphere modification,1.12
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Deliberate neural restructuring,2.12
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Experience oriented,6.86
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Food provision,1.04
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Maintenance of surroundings,1.08
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Nonfood provision,0.17
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Organization,2.09
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Somatic maintenance,10.39
+KAZ,Kazakhstan,Asia,25182.0,18080023.0,Technosphere modification,0.63
+KEN,Kenya,Africa,4669.0,52573967.0,Deliberate neural restructuring,1.31
+KEN,Kenya,Africa,4669.0,52573967.0,Experience oriented,6.55
+KEN,Kenya,Africa,4669.0,52573967.0,Food provision,1.56
+KEN,Kenya,Africa,4669.0,52573967.0,Maintenance of surroundings,0.91
+KEN,Kenya,Africa,4669.0,52573967.0,Nonfood provision,0.08
+KEN,Kenya,Africa,4669.0,52573967.0,Organization,2.41
+KEN,Kenya,Africa,4669.0,52573967.0,Somatic maintenance,10.68
+KEN,Kenya,Africa,4669.0,52573967.0,Technosphere modification,0.48
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Deliberate neural restructuring,1.93
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Experience oriented,6.99
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Food provision,1.23
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Maintenance of surroundings,1.19
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Nonfood provision,0.03
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Organization,2.09
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Somatic maintenance,10.32
+KGZ,Kyrgyzstan,Asia,4774.0,5422298.0,Technosphere modification,0.63
+KHM,Cambodia,Asia,4451.0,16486542.0,Deliberate neural restructuring,0.99
+KHM,Cambodia,Asia,4451.0,16486542.0,Experience oriented,6.83
+KHM,Cambodia,Asia,4451.0,16486542.0,Food provision,1.58
+KHM,Cambodia,Asia,4451.0,16486542.0,Maintenance of surroundings,0.5
+KHM,Cambodia,Asia,4451.0,16486542.0,Nonfood provision,0.08
+KHM,Cambodia,Asia,4451.0,16486542.0,Organization,2.51
+KHM,Cambodia,Asia,4451.0,16486542.0,Somatic maintenance,10.4
+KHM,Cambodia,Asia,4451.0,16486542.0,Technosphere modification,1.11
+KIR,Kiribati,Asia,2085.0,117608.0,Deliberate neural restructuring,1.07
+KIR,Kiribati,Asia,2085.0,117608.0,Experience oriented,6.81
+KIR,Kiribati,Asia,2085.0,117608.0,Food provision,1.54
+KIR,Kiribati,Asia,2085.0,117608.0,Maintenance of surroundings,0.56
+KIR,Kiribati,Asia,2085.0,117608.0,Nonfood provision,0.09
+KIR,Kiribati,Asia,2085.0,117608.0,Organization,2.57
+KIR,Kiribati,Asia,2085.0,117608.0,Somatic maintenance,10.42
+KIR,Kiribati,Asia,2085.0,117608.0,Technosphere modification,0.92
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Deliberate neural restructuring,1.6
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Experience oriented,6.77
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Food provision,1.11
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Maintenance of surroundings,0.65
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Nonfood provision,0.05
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Organization,3.05
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Somatic maintenance,9.93
+KOR,Republic of Korea,Asia,42298.0,50607904.0,Technosphere modification,0.84
+KWT,Kuwait,Asia,39460.0,4207077.0,Deliberate neural restructuring,1.4
+KWT,Kuwait,Asia,39460.0,4207077.0,Experience oriented,7.36
+KWT,Kuwait,Asia,39460.0,4207077.0,Food provision,1.28
+KWT,Kuwait,Asia,39460.0,4207077.0,Maintenance of surroundings,0.87
+KWT,Kuwait,Asia,39460.0,4207077.0,Nonfood provision,0.07
+KWT,Kuwait,Asia,39460.0,4207077.0,Organization,1.77
+KWT,Kuwait,Asia,39460.0,4207077.0,Somatic maintenance,10.68
+KWT,Kuwait,Asia,39460.0,4207077.0,Technosphere modification,0.56
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Deliberate neural restructuring,1.03
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Experience oriented,6.81
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Food provision,2.47
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Maintenance of surroundings,0.49
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Nonfood provision,0.14
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Organization,2.21
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Somatic maintenance,10.4
+LAO,Lao People's Democratic Republic,Asia,7689.0,6953031.0,Technosphere modification,0.45
+LBN,Lebanon,Asia,10962.0,6855709.0,Deliberate neural restructuring,1.42
+LBN,Lebanon,Asia,10962.0,6855709.0,Experience oriented,7.36
+LBN,Lebanon,Asia,10962.0,6855709.0,Food provision,1.08
+LBN,Lebanon,Asia,10962.0,6855709.0,Maintenance of surroundings,0.94
+LBN,Lebanon,Asia,10962.0,6855709.0,Nonfood provision,0.03
+LBN,Lebanon,Asia,10962.0,6855709.0,Organization,1.96
+LBN,Lebanon,Asia,10962.0,6855709.0,Somatic maintenance,10.73
+LBN,Lebanon,Asia,10962.0,6855709.0,Technosphere modification,0.47
+LBR,Liberia,Africa,1476.0,4702224.0,Deliberate neural restructuring,1.59
+LBR,Liberia,Africa,1476.0,4702224.0,Experience oriented,7.06
+LBR,Liberia,Africa,1476.0,4702224.0,Food provision,1.58
+LBR,Liberia,Africa,1476.0,4702224.0,Maintenance of surroundings,0.63
+LBR,Liberia,Africa,1476.0,4702224.0,Nonfood provision,0.16
+LBR,Liberia,Africa,1476.0,4702224.0,Organization,2.4
+LBR,Liberia,Africa,1476.0,4702224.0,Somatic maintenance,10.41
+LBR,Liberia,Africa,1476.0,4702224.0,Technosphere modification,0.18
+LBY,Libya,Africa,5586.0,6777453.0,Deliberate neural restructuring,1.5
+LBY,Libya,Africa,5586.0,6777453.0,Experience oriented,7.47
+LBY,Libya,Africa,5586.0,6777453.0,Food provision,1.55
+LBY,Libya,Africa,5586.0,6777453.0,Maintenance of surroundings,0.74
+LBY,Libya,Africa,5586.0,6777453.0,Nonfood provision,0.1
+LBY,Libya,Africa,5586.0,6777453.0,Organization,1.68
+LBY,Libya,Africa,5586.0,6777453.0,Somatic maintenance,10.42
+LBY,Libya,Africa,5586.0,6777453.0,Technosphere modification,0.54
+LCA,Saint Lucia,Americas,12664.0,182795.0,Deliberate neural restructuring,1.49
+LCA,Saint Lucia,Americas,12664.0,182795.0,Experience oriented,6.08
+LCA,Saint Lucia,Americas,12664.0,182795.0,Food provision,1.75
+LCA,Saint Lucia,Americas,12664.0,182795.0,Maintenance of surroundings,1.38
+LCA,Saint Lucia,Americas,12664.0,182795.0,Nonfood provision,0.11
+LCA,Saint Lucia,Americas,12664.0,182795.0,Organization,2.3
+LCA,Saint Lucia,Americas,12664.0,182795.0,Somatic maintenance,10.3
+LCA,Saint Lucia,Americas,12664.0,182795.0,Technosphere modification,0.58
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Deliberate neural restructuring,1.62
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Experience oriented,6.34
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Food provision,1.95
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Maintenance of surroundings,0.74
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Nonfood provision,0.07
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Organization,1.69
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Somatic maintenance,11.06
+LKA,Sri Lanka,Asia,12527.0,21323734.0,Technosphere modification,0.54
+LSO,Lesotho,Africa,2576.0,2125267.0,Deliberate neural restructuring,1.32
+LSO,Lesotho,Africa,2576.0,2125267.0,Experience oriented,6.77
+LSO,Lesotho,Africa,2576.0,2125267.0,Food provision,1.3
+LSO,Lesotho,Africa,2576.0,2125267.0,Maintenance of surroundings,0.91
+LSO,Lesotho,Africa,2576.0,2125267.0,Nonfood provision,0.24
+LSO,Lesotho,Africa,2576.0,2125267.0,Organization,1.72
+LSO,Lesotho,Africa,2576.0,2125267.0,Somatic maintenance,11.12
+LSO,Lesotho,Africa,2576.0,2125267.0,Technosphere modification,0.64
+LTU,Lithuania,Europe,36803.0,3212867.0,Deliberate neural restructuring,1.01
+LTU,Lithuania,Europe,36803.0,3212867.0,Experience oriented,6.25
+LTU,Lithuania,Europe,36803.0,3212867.0,Food provision,1.56
+LTU,Lithuania,Europe,36803.0,3212867.0,Maintenance of surroundings,1.24
+LTU,Lithuania,Europe,36803.0,3212867.0,Nonfood provision,0.11
+LTU,Lithuania,Europe,36803.0,3212867.0,Organization,2.58
+LTU,Lithuania,Europe,36803.0,3212867.0,Somatic maintenance,10.25
+LTU,Lithuania,Europe,36803.0,3212867.0,Technosphere modification,1.02
+LUX,Luxembourg,Europe,111858.0,507890.0,Deliberate neural restructuring,1.09
+LUX,Luxembourg,Europe,111858.0,507890.0,Experience oriented,7.01
+LUX,Luxembourg,Europe,111858.0,507890.0,Food provision,0.82
+LUX,Luxembourg,Europe,111858.0,507890.0,Maintenance of surroundings,0.88
+LUX,Luxembourg,Europe,111858.0,507890.0,Nonfood provision,0.02
+LUX,Luxembourg,Europe,111858.0,507890.0,Organization,3.3
+LUX,Luxembourg,Europe,111858.0,507890.0,Somatic maintenance,10.36
+LUX,Luxembourg,Europe,111858.0,507890.0,Technosphere modification,0.52
+LVA,Latvia,Europe,29869.0,2171248.0,Deliberate neural restructuring,0.87
+LVA,Latvia,Europe,29869.0,2171248.0,Experience oriented,6.47
+LVA,Latvia,Europe,29869.0,2171248.0,Food provision,1.38
+LVA,Latvia,Europe,29869.0,2171248.0,Maintenance of surroundings,1.08
+LVA,Latvia,Europe,29869.0,2171248.0,Nonfood provision,0.13
+LVA,Latvia,Europe,29869.0,2171248.0,Organization,3.01
+LVA,Latvia,Europe,29869.0,2171248.0,Somatic maintenance,10.02
+LVA,Latvia,Europe,29869.0,2171248.0,Technosphere modification,1.04
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Deliberate neural restructuring,0.87
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Experience oriented,6.31
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Food provision,2.3
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Maintenance of surroundings,0.63
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Nonfood provision,0.15
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Organization,2.34
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Somatic maintenance,10.55
+MAC,"China, Macao Special Administrative Region",Asia,53158.0,640446.0,Technosphere modification,0.84
+MAR,Morocco,Africa,7223.0,33241898.0,Deliberate neural restructuring,1.5
+MAR,Morocco,Africa,7223.0,33241898.0,Experience oriented,7.7
+MAR,Morocco,Africa,7223.0,33241898.0,Food provision,1.73
+MAR,Morocco,Africa,7223.0,33241898.0,Maintenance of surroundings,0.67
+MAR,Morocco,Africa,7223.0,33241898.0,Nonfood provision,0.2
+MAR,Morocco,Africa,7223.0,33241898.0,Organization,1.63
+MAR,Morocco,Africa,7223.0,33241898.0,Somatic maintenance,10.03
+MAR,Morocco,Africa,7223.0,33241898.0,Technosphere modification,0.55
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Deliberate neural restructuring,0.93
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Experience oriented,6.38
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Food provision,2.45
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Maintenance of surroundings,1.01
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Nonfood provision,0.37
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Organization,1.67
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Somatic maintenance,10.59
+MDA,Republic of Moldova,Europe,12144.0,4043258.0,Technosphere modification,0.61
+MDG,Madagascar,Africa,1516.0,24234080.0,Deliberate neural restructuring,1.2
+MDG,Madagascar,Africa,1516.0,24234080.0,Experience oriented,6.55
+MDG,Madagascar,Africa,1516.0,24234080.0,Food provision,2.42
+MDG,Madagascar,Africa,1516.0,24234080.0,Maintenance of surroundings,0.85
+MDG,Madagascar,Africa,1516.0,24234080.0,Nonfood provision,0.12
+MDG,Madagascar,Africa,1516.0,24234080.0,Organization,1.88
+MDG,Madagascar,Africa,1516.0,24234080.0,Somatic maintenance,10.64
+MDG,Madagascar,Africa,1516.0,24234080.0,Technosphere modification,0.34
+MDV,Maldives,Asia,18588.0,530957.0,Deliberate neural restructuring,1.75
+MDV,Maldives,Asia,18588.0,530957.0,Experience oriented,6.35
+MDV,Maldives,Asia,18588.0,530957.0,Food provision,1.85
+MDV,Maldives,Asia,18588.0,530957.0,Maintenance of surroundings,0.8
+MDV,Maldives,Asia,18588.0,530957.0,Nonfood provision,0.08
+MDV,Maldives,Asia,18588.0,530957.0,Organization,1.83
+MDV,Maldives,Asia,18588.0,530957.0,Somatic maintenance,11.12
+MDV,Maldives,Asia,18588.0,530957.0,Technosphere modification,0.23
+MEX,Mexico,Americas,18134.0,127575529.0,Deliberate neural restructuring,1.45
+MEX,Mexico,Americas,18134.0,127575529.0,Experience oriented,5.99
+MEX,Mexico,Americas,18134.0,127575529.0,Food provision,1.78
+MEX,Mexico,Americas,18134.0,127575529.0,Maintenance of surroundings,1.31
+MEX,Mexico,Americas,18134.0,127575529.0,Nonfood provision,0.08
+MEX,Mexico,Americas,18134.0,127575529.0,Organization,2.19
+MEX,Mexico,Americas,18134.0,127575529.0,Somatic maintenance,10.35
+MEX,Mexico,Americas,18134.0,127575529.0,Technosphere modification,0.85
+MKD,North Macedonia,Europe,15842.0,2083458.0,Deliberate neural restructuring,0.89
+MKD,North Macedonia,Europe,15842.0,2083458.0,Experience oriented,7.32
+MKD,North Macedonia,Europe,15842.0,2083458.0,Food provision,1.44
+MKD,North Macedonia,Europe,15842.0,2083458.0,Maintenance of surroundings,1.11
+MKD,North Macedonia,Europe,15842.0,2083458.0,Nonfood provision,0.08
+MKD,North Macedonia,Europe,15842.0,2083458.0,Organization,2.37
+MKD,North Macedonia,Europe,15842.0,2083458.0,Somatic maintenance,10.16
+MKD,North Macedonia,Europe,15842.0,2083458.0,Technosphere modification,0.66
+MLI,Mali,Africa,2276.0,19077755.0,Deliberate neural restructuring,1.54
+MLI,Mali,Africa,2276.0,19077755.0,Experience oriented,7.06
+MLI,Mali,Africa,2276.0,19077755.0,Food provision,2.26
+MLI,Mali,Africa,2276.0,19077755.0,Maintenance of surroundings,0.65
+MLI,Mali,Africa,2276.0,19077755.0,Nonfood provision,0.14
+MLI,Mali,Africa,2276.0,19077755.0,Organization,1.79
+MLI,Mali,Africa,2276.0,19077755.0,Somatic maintenance,10.37
+MLI,Mali,Africa,2276.0,19077755.0,Technosphere modification,0.18
+MLT,Malta,Europe,40625.0,440377.0,Deliberate neural restructuring,0.96
+MLT,Malta,Europe,40625.0,440377.0,Experience oriented,7.39
+MLT,Malta,Europe,40625.0,440377.0,Food provision,1.17
+MLT,Malta,Europe,40625.0,440377.0,Maintenance of surroundings,1.2
+MLT,Malta,Europe,40625.0,440377.0,Nonfood provision,0.01
+MLT,Malta,Europe,40625.0,440377.0,Organization,2.54
+MLT,Malta,Europe,40625.0,440377.0,Somatic maintenance,10.23
+MLT,Malta,Europe,40625.0,440377.0,Technosphere modification,0.51
+MMR,Myanmar,Asia,4969.0,54045422.0,Deliberate neural restructuring,1.0
+MMR,Myanmar,Asia,4969.0,54045422.0,Experience oriented,6.79
+MMR,Myanmar,Asia,4969.0,54045422.0,Food provision,2.08
+MMR,Myanmar,Asia,4969.0,54045422.0,Maintenance of surroundings,0.5
+MMR,Myanmar,Asia,4969.0,54045422.0,Nonfood provision,0.12
+MMR,Myanmar,Asia,4969.0,54045422.0,Organization,2.39
+MMR,Myanmar,Asia,4969.0,54045422.0,Somatic maintenance,10.41
+MMR,Myanmar,Asia,4969.0,54045422.0,Technosphere modification,0.69
+MNE,Montenegro,Europe,18250.0,627988.0,Deliberate neural restructuring,0.91
+MNE,Montenegro,Europe,18250.0,627988.0,Experience oriented,7.33
+MNE,Montenegro,Europe,18250.0,627988.0,Food provision,1.28
+MNE,Montenegro,Europe,18250.0,627988.0,Maintenance of surroundings,1.15
+MNE,Montenegro,Europe,18250.0,627988.0,Nonfood provision,0.06
+MNE,Montenegro,Europe,18250.0,627988.0,Organization,2.63
+MNE,Montenegro,Europe,18250.0,627988.0,Somatic maintenance,10.11
+MNE,Montenegro,Europe,18250.0,627988.0,Technosphere modification,0.53
+MNG,Mongolia,Asia,11210.0,3225166.0,Deliberate neural restructuring,0.87
+MNG,Mongolia,Asia,11210.0,3225166.0,Experience oriented,7.05
+MNG,Mongolia,Asia,11210.0,3225166.0,Food provision,1.53
+MNG,Mongolia,Asia,11210.0,3225166.0,Maintenance of surroundings,0.5
+MNG,Mongolia,Asia,11210.0,3225166.0,Nonfood provision,0.4
+MNG,Mongolia,Asia,11210.0,3225166.0,Organization,2.23
+MNG,Mongolia,Asia,11210.0,3225166.0,Somatic maintenance,10.91
+MNG,Mongolia,Asia,11210.0,3225166.0,Technosphere modification,0.55
+MOZ,Mozambique,Africa,1210.0,27042001.0,Deliberate neural restructuring,1.22
+MOZ,Mozambique,Africa,1210.0,27042001.0,Experience oriented,6.55
+MOZ,Mozambique,Africa,1210.0,27042001.0,Food provision,2.12
+MOZ,Mozambique,Africa,1210.0,27042001.0,Maintenance of surroundings,0.87
+MOZ,Mozambique,Africa,1210.0,27042001.0,Nonfood provision,0.12
+MOZ,Mozambique,Africa,1210.0,27042001.0,Organization,2.11
+MOZ,Mozambique,Africa,1210.0,27042001.0,Somatic maintenance,10.65
+MOZ,Mozambique,Africa,1210.0,27042001.0,Technosphere modification,0.36
+MRT,Mauritania,Africa,5530.0,4525698.0,Deliberate neural restructuring,1.56
+MRT,Mauritania,Africa,5530.0,4525698.0,Experience oriented,7.05
+MRT,Mauritania,Africa,5530.0,4525698.0,Food provision,1.64
+MRT,Mauritania,Africa,5530.0,4525698.0,Maintenance of surroundings,0.78
+MRT,Mauritania,Africa,5530.0,4525698.0,Nonfood provision,0.12
+MRT,Mauritania,Africa,5530.0,4525698.0,Organization,2.11
+MRT,Mauritania,Africa,5530.0,4525698.0,Somatic maintenance,10.45
+MRT,Mauritania,Africa,5530.0,4525698.0,Technosphere modification,0.3
+MUS,Mauritius,Africa,19236.0,1267184.0,Deliberate neural restructuring,1.44
+MUS,Mauritius,Africa,19236.0,1267184.0,Experience oriented,6.61
+MUS,Mauritius,Africa,19236.0,1267184.0,Food provision,1.42
+MUS,Mauritius,Africa,19236.0,1267184.0,Maintenance of surroundings,1.07
+MUS,Mauritius,Africa,19236.0,1267184.0,Nonfood provision,0.03
+MUS,Mauritius,Africa,19236.0,1267184.0,Organization,2.22
+MUS,Mauritius,Africa,19236.0,1267184.0,Somatic maintenance,10.37
+MUS,Mauritius,Africa,19236.0,1267184.0,Technosphere modification,0.84
+MWI,Malawi,Africa,942.0,18628749.0,Deliberate neural restructuring,1.25
+MWI,Malawi,Africa,942.0,18628749.0,Experience oriented,6.55
+MWI,Malawi,Africa,942.0,18628749.0,Food provision,2.08
+MWI,Malawi,Africa,942.0,18628749.0,Maintenance of surroundings,0.87
+MWI,Malawi,Africa,942.0,18628749.0,Nonfood provision,0.1
+MWI,Malawi,Africa,942.0,18628749.0,Organization,2.09
+MWI,Malawi,Africa,942.0,18628749.0,Somatic maintenance,10.66
+MWI,Malawi,Africa,942.0,18628749.0,Technosphere modification,0.37
+MYS,Malaysia,Asia,25976.0,31949789.0,Deliberate neural restructuring,1.15
+MYS,Malaysia,Asia,25976.0,31949789.0,Experience oriented,6.85
+MYS,Malaysia,Asia,25976.0,31949789.0,Food provision,0.99
+MYS,Malaysia,Asia,25976.0,31949789.0,Maintenance of surroundings,0.6
+MYS,Malaysia,Asia,25976.0,31949789.0,Nonfood provision,0.1
+MYS,Malaysia,Asia,25976.0,31949789.0,Organization,2.71
+MYS,Malaysia,Asia,25976.0,31949789.0,Somatic maintenance,10.42
+MYS,Malaysia,Asia,25976.0,31949789.0,Technosphere modification,1.17
+NAM,Namibia,Africa,8908.0,2448300.0,Deliberate neural restructuring,1.37
+NAM,Namibia,Africa,8908.0,2448300.0,Experience oriented,6.76
+NAM,Namibia,Africa,8908.0,2448300.0,Food provision,1.35
+NAM,Namibia,Africa,8908.0,2448300.0,Maintenance of surroundings,1.03
+NAM,Namibia,Africa,8908.0,2448300.0,Nonfood provision,0.15
+NAM,Namibia,Africa,8908.0,2448300.0,Organization,1.86
+NAM,Namibia,Africa,8908.0,2448300.0,Somatic maintenance,11.19
+NAM,Namibia,Africa,8908.0,2448300.0,Technosphere modification,0.3
+NER,Niger,Africa,1193.0,21602388.0,Deliberate neural restructuring,1.57
+NER,Niger,Africa,1193.0,21602388.0,Experience oriented,7.04
+NER,Niger,Africa,1193.0,21602388.0,Food provision,1.74
+NER,Niger,Africa,1193.0,21602388.0,Maintenance of surroundings,0.71
+NER,Niger,Africa,1193.0,21602388.0,Nonfood provision,0.1
+NER,Niger,Africa,1193.0,21602388.0,Organization,1.98
+NER,Niger,Africa,1193.0,21602388.0,Somatic maintenance,10.49
+NER,Niger,Africa,1193.0,21602388.0,Technosphere modification,0.37
+NGA,Nigeria,Africa,4917.0,200963603.0,Deliberate neural restructuring,1.55
+NGA,Nigeria,Africa,4917.0,200963603.0,Experience oriented,7.05
+NGA,Nigeria,Africa,4917.0,200963603.0,Food provision,1.71
+NGA,Nigeria,Africa,4917.0,200963603.0,Maintenance of surroundings,0.67
+NGA,Nigeria,Africa,4917.0,200963603.0,Nonfood provision,0.17
+NGA,Nigeria,Africa,4917.0,200963603.0,Organization,2.09
+NGA,Nigeria,Africa,4917.0,200963603.0,Somatic maintenance,10.39
+NGA,Nigeria,Africa,4917.0,200963603.0,Technosphere modification,0.36
+NIC,Nicaragua,Americas,5285.0,5982530.0,Deliberate neural restructuring,1.44
+NIC,Nicaragua,Americas,5285.0,5982530.0,Experience oriented,6.07
+NIC,Nicaragua,Americas,5285.0,5982530.0,Food provision,1.97
+NIC,Nicaragua,Americas,5285.0,5982530.0,Maintenance of surroundings,1.25
+NIC,Nicaragua,Americas,5285.0,5982530.0,Nonfood provision,0.27
+NIC,Nicaragua,Americas,5285.0,5982530.0,Organization,2.03
+NIC,Nicaragua,Americas,5285.0,5982530.0,Somatic maintenance,10.27
+NIC,Nicaragua,Americas,5285.0,5982530.0,Technosphere modification,0.67
+NLD,Netherlands,Europe,54539.0,16682927.0,Deliberate neural restructuring,0.91
+NLD,Netherlands,Europe,54539.0,16682927.0,Experience oriented,7.83
+NLD,Netherlands,Europe,54539.0,16682927.0,Food provision,0.86
+NLD,Netherlands,Europe,54539.0,16682927.0,Maintenance of surroundings,0.89
+NLD,Netherlands,Europe,54539.0,16682927.0,Nonfood provision,0.03
+NLD,Netherlands,Europe,54539.0,16682927.0,Organization,2.67
+NLD,Netherlands,Europe,54539.0,16682927.0,Somatic maintenance,10.21
+NLD,Netherlands,Europe,54539.0,16682927.0,Technosphere modification,0.62
+NOR,Norway,Europe,62374.0,4885878.0,Deliberate neural restructuring,1.07
+NOR,Norway,Europe,62374.0,4885878.0,Experience oriented,7.71
+NOR,Norway,Europe,62374.0,4885878.0,Food provision,0.86
+NOR,Norway,Europe,62374.0,4885878.0,Maintenance of surroundings,0.98
+NOR,Norway,Europe,62374.0,4885878.0,Nonfood provision,0.08
+NOR,Norway,Europe,62374.0,4885878.0,Organization,2.52
+NOR,Norway,Europe,62374.0,4885878.0,Somatic maintenance,10.07
+NOR,Norway,Europe,62374.0,4885878.0,Technosphere modification,0.71
+NPL,Nepal,Asia,3849.0,27632682.0,Deliberate neural restructuring,1.67
+NPL,Nepal,Asia,3849.0,27632682.0,Experience oriented,6.34
+NPL,Nepal,Asia,3849.0,27632682.0,Food provision,1.94
+NPL,Nepal,Asia,3849.0,27632682.0,Maintenance of surroundings,0.73
+NPL,Nepal,Asia,3849.0,27632682.0,Nonfood provision,0.08
+NPL,Nepal,Asia,3849.0,27632682.0,Organization,1.56
+NPL,Nepal,Asia,3849.0,27632682.0,Somatic maintenance,11.05
+NPL,Nepal,Asia,3849.0,27632682.0,Technosphere modification,0.64
+NZL,New Zealand,Oceania,39830.0,4323338.0,Deliberate neural restructuring,1.09
+NZL,New Zealand,Oceania,39830.0,4323338.0,Experience oriented,7.09
+NZL,New Zealand,Oceania,39830.0,4323338.0,Food provision,0.98
+NZL,New Zealand,Oceania,39830.0,4323338.0,Maintenance of surroundings,0.89
+NZL,New Zealand,Oceania,39830.0,4323338.0,Nonfood provision,0.06
+NZL,New Zealand,Oceania,39830.0,4323338.0,Organization,2.54
+NZL,New Zealand,Oceania,39830.0,4323338.0,Somatic maintenance,10.43
+NZL,New Zealand,Oceania,39830.0,4323338.0,Technosphere modification,0.9
+OMN,Oman,Asia,28607.0,4974992.0,Deliberate neural restructuring,2.01
+OMN,Oman,Asia,28607.0,4974992.0,Experience oriented,6.98
+OMN,Oman,Asia,28607.0,4974992.0,Food provision,1.02
+OMN,Oman,Asia,28607.0,4974992.0,Maintenance of surroundings,0.61
+OMN,Oman,Asia,28607.0,4974992.0,Nonfood provision,0.07
+OMN,Oman,Asia,28607.0,4974992.0,Organization,1.5
+OMN,Oman,Asia,28607.0,4974992.0,Somatic maintenance,11.33
+OMN,Oman,Asia,28607.0,4974992.0,Technosphere modification,0.5
+PAK,Pakistan,Asia,4882.0,191260799.0,Deliberate neural restructuring,1.82
+PAK,Pakistan,Asia,4882.0,191260799.0,Experience oriented,5.51
+PAK,Pakistan,Asia,4882.0,191260799.0,Food provision,2.14
+PAK,Pakistan,Asia,4882.0,191260799.0,Maintenance of surroundings,0.55
+PAK,Pakistan,Asia,4882.0,191260799.0,Nonfood provision,0.1
+PAK,Pakistan,Asia,4882.0,191260799.0,Organization,2.18
+PAK,Pakistan,Asia,4882.0,191260799.0,Somatic maintenance,10.82
+PAK,Pakistan,Asia,4882.0,191260799.0,Technosphere modification,0.88
+PAN,Panama,Americas,25597.0,3901311.0,Deliberate neural restructuring,1.51
+PAN,Panama,Americas,25597.0,3901311.0,Experience oriented,6.08
+PAN,Panama,Americas,25597.0,3901311.0,Food provision,1.63
+PAN,Panama,Americas,25597.0,3901311.0,Maintenance of surroundings,1.36
+PAN,Panama,Americas,25597.0,3901311.0,Nonfood provision,0.08
+PAN,Panama,Americas,25597.0,3901311.0,Organization,2.32
+PAN,Panama,Americas,25597.0,3901311.0,Somatic maintenance,10.35
+PAN,Panama,Americas,25597.0,3901311.0,Technosphere modification,0.66
+PER,Peru,Americas,11253.0,32510462.0,Deliberate neural restructuring,1.16
+PER,Peru,Americas,11253.0,32510462.0,Experience oriented,7.05
+PER,Peru,Americas,11253.0,32510462.0,Food provision,1.43
+PER,Peru,Americas,11253.0,32510462.0,Maintenance of surroundings,0.74
+PER,Peru,Americas,11253.0,32510462.0,Nonfood provision,0.08
+PER,Peru,Americas,11253.0,32510462.0,Organization,2.7
+PER,Peru,Americas,11253.0,32510462.0,Somatic maintenance,10.25
+PER,Peru,Americas,11253.0,32510462.0,Technosphere modification,0.6
+PHL,Philippines,Asia,8012.0,108116622.0,Deliberate neural restructuring,1.05
+PHL,Philippines,Asia,8012.0,108116622.0,Experience oriented,6.83
+PHL,Philippines,Asia,8012.0,108116622.0,Food provision,1.25
+PHL,Philippines,Asia,8012.0,108116622.0,Maintenance of surroundings,0.61
+PHL,Philippines,Asia,8012.0,108116622.0,Nonfood provision,0.05
+PHL,Philippines,Asia,8012.0,108116622.0,Organization,3.02
+PHL,Philippines,Asia,8012.0,108116622.0,Somatic maintenance,10.42
+PHL,Philippines,Asia,8012.0,108116622.0,Technosphere modification,0.76
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Deliberate neural restructuring,1.07
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Experience oriented,6.81
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Food provision,1.54
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Maintenance of surroundings,0.56
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Nonfood provision,0.09
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Organization,2.57
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Somatic maintenance,10.42
+PNG,Papua New Guinea,Asia,3634.0,8776119.0,Technosphere modification,0.92
+POL,Poland,Europe,32327.0,38329784.0,Deliberate neural restructuring,1.04
+POL,Poland,Europe,32327.0,38329784.0,Experience oriented,6.88
+POL,Poland,Europe,32327.0,38329784.0,Food provision,1.5
+POL,Poland,Europe,32327.0,38329784.0,Maintenance of surroundings,0.98
+POL,Poland,Europe,32327.0,38329784.0,Nonfood provision,0.09
+POL,Poland,Europe,32327.0,38329784.0,Organization,2.34
+POL,Poland,Europe,32327.0,38329784.0,Somatic maintenance,10.4
+POL,Poland,Europe,32327.0,38329784.0,Technosphere modification,0.75
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Deliberate neural restructuring,1.45
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Experience oriented,6.07
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Food provision,1.81
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Maintenance of surroundings,1.3
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Nonfood provision,0.11
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Organization,2.16
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Somatic maintenance,10.33
+PRI,Puerto Rico,Americas,32254.0,2933404.0,Technosphere modification,0.76
+PRT,Portugal,Europe,32270.0,10226178.0,Deliberate neural restructuring,0.96
+PRT,Portugal,Europe,32270.0,10226178.0,Experience oriented,7.3
+PRT,Portugal,Europe,32270.0,10226178.0,Food provision,1.27
+PRT,Portugal,Europe,32270.0,10226178.0,Maintenance of surroundings,1.16
+PRT,Portugal,Europe,32270.0,10226178.0,Nonfood provision,0.03
+PRT,Portugal,Europe,32270.0,10226178.0,Organization,2.41
+PRT,Portugal,Europe,32270.0,10226178.0,Somatic maintenance,10.22
+PRT,Portugal,Europe,32270.0,10226178.0,Technosphere modification,0.64
+PRY,Paraguay,Americas,12210.0,7044639.0,Deliberate neural restructuring,1.2
+PRY,Paraguay,Americas,12210.0,7044639.0,Experience oriented,7.08
+PRY,Paraguay,Americas,12210.0,7044639.0,Food provision,1.14
+PRY,Paraguay,Americas,12210.0,7044639.0,Maintenance of surroundings,0.78
+PRY,Paraguay,Americas,12210.0,7044639.0,Nonfood provision,0.08
+PRY,Paraguay,Americas,12210.0,7044639.0,Organization,2.66
+PRY,Paraguay,Americas,12210.0,7044639.0,Somatic maintenance,10.28
+PRY,Paraguay,Americas,12210.0,7044639.0,Technosphere modification,0.78
+QAT,Qatar,Asia,88640.0,2832071.0,Deliberate neural restructuring,1.36
+QAT,Qatar,Asia,88640.0,2832071.0,Experience oriented,7.35
+QAT,Qatar,Asia,88640.0,2832071.0,Food provision,1.01
+QAT,Qatar,Asia,88640.0,2832071.0,Maintenance of surroundings,0.83
+QAT,Qatar,Asia,88640.0,2832071.0,Nonfood provision,0.13
+QAT,Qatar,Asia,88640.0,2832071.0,Organization,1.57
+QAT,Qatar,Asia,88640.0,2832071.0,Somatic maintenance,10.67
+QAT,Qatar,Asia,88640.0,2832071.0,Technosphere modification,1.08
+ROU,Romania,Europe,28937.0,20471860.0,Deliberate neural restructuring,0.84
+ROU,Romania,Europe,28937.0,20471860.0,Experience oriented,6.63
+ROU,Romania,Europe,28937.0,20471860.0,Food provision,2.04
+ROU,Romania,Europe,28937.0,20471860.0,Maintenance of surroundings,1.23
+ROU,Romania,Europe,28937.0,20471860.0,Nonfood provision,0.12
+ROU,Romania,Europe,28937.0,20471860.0,Organization,1.82
+ROU,Romania,Europe,28937.0,20471860.0,Somatic maintenance,10.62
+ROU,Romania,Europe,28937.0,20471860.0,Technosphere modification,0.71
+RUS,Russian Federation,Europe,26450.0,145734034.0,Deliberate neural restructuring,1.02
+RUS,Russian Federation,Europe,26450.0,145734034.0,Experience oriented,6.19
+RUS,Russian Federation,Europe,26450.0,145734034.0,Food provision,1.35
+RUS,Russian Federation,Europe,26450.0,145734034.0,Maintenance of surroundings,0.98
+RUS,Russian Federation,Europe,26450.0,145734034.0,Nonfood provision,0.36
+RUS,Russian Federation,Europe,26450.0,145734034.0,Organization,2.12
+RUS,Russian Federation,Europe,26450.0,145734034.0,Somatic maintenance,10.73
+RUS,Russian Federation,Europe,26450.0,145734034.0,Technosphere modification,1.25
+RWA,Rwanda,Africa,2215.0,12301969.0,Deliberate neural restructuring,1.25
+RWA,Rwanda,Africa,2215.0,12301969.0,Experience oriented,6.56
+RWA,Rwanda,Africa,2215.0,12301969.0,Food provision,1.72
+RWA,Rwanda,Africa,2215.0,12301969.0,Maintenance of surroundings,1.0
+RWA,Rwanda,Africa,2215.0,12301969.0,Nonfood provision,0.1
+RWA,Rwanda,Africa,2215.0,12301969.0,Organization,2.2
+RWA,Rwanda,Africa,2215.0,12301969.0,Somatic maintenance,10.69
+RWA,Rwanda,Africa,2215.0,12301969.0,Technosphere modification,0.46
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Deliberate neural restructuring,1.4
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Experience oriented,7.36
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Food provision,1.28
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Maintenance of surroundings,0.87
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Nonfood provision,0.07
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Organization,1.77
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Somatic maintenance,10.68
+SAU,Saudi Arabia,Asia,44373.0,34268529.0,Technosphere modification,0.56
+SEN,Senegal,Africa,3297.0,16296362.0,Deliberate neural restructuring,1.57
+SEN,Senegal,Africa,3297.0,16296362.0,Experience oriented,7.04
+SEN,Senegal,Africa,3297.0,16296362.0,Food provision,1.2
+SEN,Senegal,Africa,3297.0,16296362.0,Maintenance of surroundings,0.77
+SEN,Senegal,Africa,3297.0,16296362.0,Nonfood provision,0.08
+SEN,Senegal,Africa,3297.0,16296362.0,Organization,2.3
+SEN,Senegal,Africa,3297.0,16296362.0,Somatic maintenance,10.5
+SEN,Senegal,Africa,3297.0,16296362.0,Technosphere modification,0.53
+SGP,Singapore,Asia,92003.0,5804343.0,Deliberate neural restructuring,1.07
+SGP,Singapore,Asia,92003.0,5804343.0,Experience oriented,6.81
+SGP,Singapore,Asia,92003.0,5804343.0,Food provision,1.54
+SGP,Singapore,Asia,92003.0,5804343.0,Maintenance of surroundings,0.56
+SGP,Singapore,Asia,92003.0,5804343.0,Nonfood provision,0.09
+SGP,Singapore,Asia,92003.0,5804343.0,Organization,2.57
+SGP,Singapore,Asia,92003.0,5804343.0,Somatic maintenance,10.42
+SGP,Singapore,Asia,92003.0,5804343.0,Technosphere modification,0.92
+SLB,Solomon Islands,Asia,2327.0,571329.0,Deliberate neural restructuring,1.2
+SLB,Solomon Islands,Asia,2327.0,571329.0,Experience oriented,6.82
+SLB,Solomon Islands,Asia,2327.0,571329.0,Food provision,1.8
+SLB,Solomon Islands,Asia,2327.0,571329.0,Maintenance of surroundings,0.63
+SLB,Solomon Islands,Asia,2327.0,571329.0,Nonfood provision,0.14
+SLB,Solomon Islands,Asia,2327.0,571329.0,Organization,2.33
+SLB,Solomon Islands,Asia,2327.0,571329.0,Somatic maintenance,10.47
+SLB,Solomon Islands,Asia,2327.0,571329.0,Technosphere modification,0.6
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Deliberate neural restructuring,1.54
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Experience oriented,7.05
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Food provision,1.78
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Maintenance of surroundings,0.61
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Nonfood provision,0.16
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Organization,2.29
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Somatic maintenance,10.35
+SLE,Sierra Leone,Africa,1635.0,7650149.0,Technosphere modification,0.22
+SLV,El Salvador,Americas,7983.0,6183877.0,Deliberate neural restructuring,1.16
+SLV,El Salvador,Americas,7983.0,6183877.0,Experience oriented,6.73
+SLV,El Salvador,Americas,7983.0,6183877.0,Food provision,1.88
+SLV,El Salvador,Americas,7983.0,6183877.0,Maintenance of surroundings,1.13
+SLV,El Salvador,Americas,7983.0,6183877.0,Nonfood provision,0.04
+SLV,El Salvador,Americas,7983.0,6183877.0,Organization,2.59
+SLV,El Salvador,Americas,7983.0,6183877.0,Somatic maintenance,9.84
+SLV,El Salvador,Americas,7983.0,6183877.0,Technosphere modification,0.62
+SOM,Somalia,Africa,876.0,15442906.0,Deliberate neural restructuring,1.25
+SOM,Somalia,Africa,876.0,15442906.0,Experience oriented,6.55
+SOM,Somalia,Africa,876.0,15442906.0,Food provision,2.08
+SOM,Somalia,Africa,876.0,15442906.0,Maintenance of surroundings,0.87
+SOM,Somalia,Africa,876.0,15442906.0,Nonfood provision,0.1
+SOM,Somalia,Africa,876.0,15442906.0,Organization,2.09
+SOM,Somalia,Africa,876.0,15442906.0,Somatic maintenance,10.66
+SOM,Somalia,Africa,876.0,15442906.0,Technosphere modification,0.37
+SRB,Serbia,Europe,18149.0,8963761.0,Deliberate neural restructuring,0.84
+SRB,Serbia,Europe,18149.0,8963761.0,Experience oriented,7.56
+SRB,Serbia,Europe,18149.0,8963761.0,Food provision,1.84
+SRB,Serbia,Europe,18149.0,8963761.0,Maintenance of surroundings,1.1
+SRB,Serbia,Europe,18149.0,8963761.0,Nonfood provision,0.1
+SRB,Serbia,Europe,18149.0,8963761.0,Organization,2.03
+SRB,Serbia,Europe,18149.0,8963761.0,Somatic maintenance,9.98
+SRB,Serbia,Europe,18149.0,8963761.0,Technosphere modification,0.55
+SSD,South Sudan,Africa,750.0,11062114.0,Deliberate neural restructuring,1.25
+SSD,South Sudan,Africa,750.0,11062114.0,Experience oriented,6.55
+SSD,South Sudan,Africa,750.0,11062114.0,Food provision,2.08
+SSD,South Sudan,Africa,750.0,11062114.0,Maintenance of surroundings,0.87
+SSD,South Sudan,Africa,750.0,11062114.0,Nonfood provision,0.1
+SSD,South Sudan,Africa,750.0,11062114.0,Organization,2.09
+SSD,South Sudan,Africa,750.0,11062114.0,Somatic maintenance,10.66
+SSD,South Sudan,Africa,750.0,11062114.0,Technosphere modification,0.37
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Deliberate neural restructuring,2.39
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Experience oriented,5.43
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Food provision,1.89
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Maintenance of surroundings,0.72
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Nonfood provision,0.18
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Organization,1.99
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Somatic maintenance,10.93
+STP,Sao Tome and Principe,Africa,3630.0,215048.0,Technosphere modification,0.47
+SUR,Suriname,Americas,13758.0,581363.0,Deliberate neural restructuring,1.2
+SUR,Suriname,Americas,13758.0,581363.0,Experience oriented,7.08
+SUR,Suriname,Americas,13758.0,581363.0,Food provision,1.14
+SUR,Suriname,Americas,13758.0,581363.0,Maintenance of surroundings,0.78
+SUR,Suriname,Americas,13758.0,581363.0,Nonfood provision,0.08
+SUR,Suriname,Americas,13758.0,581363.0,Organization,2.66
+SUR,Suriname,Americas,13758.0,581363.0,Somatic maintenance,10.28
+SUR,Suriname,Americas,13758.0,581363.0,Technosphere modification,0.78
+SVK,Slovakia,Europe,31007.0,5457012.0,Deliberate neural restructuring,0.98
+SVK,Slovakia,Europe,31007.0,5457012.0,Experience oriented,6.42
+SVK,Slovakia,Europe,31007.0,5457012.0,Food provision,1.39
+SVK,Slovakia,Europe,31007.0,5457012.0,Maintenance of surroundings,1.04
+SVK,Slovakia,Europe,31007.0,5457012.0,Nonfood provision,0.2
+SVK,Slovakia,Europe,31007.0,5457012.0,Organization,2.05
+SVK,Slovakia,Europe,31007.0,5457012.0,Somatic maintenance,10.69
+SVK,Slovakia,Europe,31007.0,5457012.0,Technosphere modification,1.24
+SVN,Slovenia,Europe,36786.0,2023049.0,Deliberate neural restructuring,0.91
+SVN,Slovenia,Europe,36786.0,2023049.0,Experience oriented,6.86
+SVN,Slovenia,Europe,36786.0,2023049.0,Food provision,1.6
+SVN,Slovenia,Europe,36786.0,2023049.0,Maintenance of surroundings,1.4
+SVN,Slovenia,Europe,36786.0,2023049.0,Nonfood provision,0.07
+SVN,Slovenia,Europe,36786.0,2023049.0,Organization,2.21
+SVN,Slovenia,Europe,36786.0,2023049.0,Somatic maintenance,9.78
+SVN,Slovenia,Europe,36786.0,2023049.0,Technosphere modification,1.17
+SWE,Sweden,Europe,51327.0,9139759.0,Deliberate neural restructuring,0.97
+SWE,Sweden,Europe,51327.0,9139759.0,Experience oriented,7.86
+SWE,Sweden,Europe,51327.0,9139759.0,Food provision,0.95
+SWE,Sweden,Europe,51327.0,9139759.0,Maintenance of surroundings,0.89
+SWE,Sweden,Europe,51327.0,9139759.0,Nonfood provision,0.08
+SWE,Sweden,Europe,51327.0,9139759.0,Organization,2.51
+SWE,Sweden,Europe,51327.0,9139759.0,Somatic maintenance,10.0
+SWE,Sweden,Europe,51327.0,9139759.0,Technosphere modification,0.76
+SWZ,Eswatini,Africa,8491.0,1113994.0,Deliberate neural restructuring,1.38
+SWZ,Eswatini,Africa,8491.0,1113994.0,Experience oriented,6.76
+SWZ,Eswatini,Africa,8491.0,1113994.0,Food provision,1.17
+SWZ,Eswatini,Africa,8491.0,1113994.0,Maintenance of surroundings,0.97
+SWZ,Eswatini,Africa,8491.0,1113994.0,Nonfood provision,0.15
+SWZ,Eswatini,Africa,8491.0,1113994.0,Organization,2.0
+SWZ,Eswatini,Africa,8491.0,1113994.0,Somatic maintenance,11.21
+SWZ,Eswatini,Africa,8491.0,1113994.0,Technosphere modification,0.37
+SYC,Seychelles,Africa,24091.0,97741.0,Deliberate neural restructuring,1.25
+SYC,Seychelles,Africa,24091.0,97741.0,Experience oriented,6.55
+SYC,Seychelles,Africa,24091.0,97741.0,Food provision,2.08
+SYC,Seychelles,Africa,24091.0,97741.0,Maintenance of surroundings,0.87
+SYC,Seychelles,Africa,24091.0,97741.0,Nonfood provision,0.1
+SYC,Seychelles,Africa,24091.0,97741.0,Organization,2.09
+SYC,Seychelles,Africa,24091.0,97741.0,Somatic maintenance,10.66
+SYC,Seychelles,Africa,24091.0,97741.0,Technosphere modification,0.37
+TCD,Chad,Africa,1527.0,15946882.0,Deliberate neural restructuring,2.39
+TCD,Chad,Africa,1527.0,15946882.0,Experience oriented,5.43
+TCD,Chad,Africa,1527.0,15946882.0,Food provision,1.89
+TCD,Chad,Africa,1527.0,15946882.0,Maintenance of surroundings,0.72
+TCD,Chad,Africa,1527.0,15946882.0,Nonfood provision,0.18
+TCD,Chad,Africa,1527.0,15946882.0,Organization,1.99
+TCD,Chad,Africa,1527.0,15946882.0,Somatic maintenance,10.93
+TCD,Chad,Africa,1527.0,15946882.0,Technosphere modification,0.47
+TGO,Togo,Africa,2084.0,8082359.0,Deliberate neural restructuring,1.55
+TGO,Togo,Africa,2084.0,8082359.0,Experience oriented,7.05
+TGO,Togo,Africa,2084.0,8082359.0,Food provision,1.71
+TGO,Togo,Africa,2084.0,8082359.0,Maintenance of surroundings,0.67
+TGO,Togo,Africa,2084.0,8082359.0,Nonfood provision,0.17
+TGO,Togo,Africa,2084.0,8082359.0,Organization,2.09
+TGO,Togo,Africa,2084.0,8082359.0,Somatic maintenance,10.39
+TGO,Togo,Africa,2084.0,8082359.0,Technosphere modification,0.36
+THA,Thailand,Asia,17287.0,68714519.0,Deliberate neural restructuring,1.03
+THA,Thailand,Asia,17287.0,68714519.0,Experience oriented,6.83
+THA,Thailand,Asia,17287.0,68714519.0,Food provision,1.7
+THA,Thailand,Asia,17287.0,68714519.0,Maintenance of surroundings,0.55
+THA,Thailand,Asia,17287.0,68714519.0,Nonfood provision,0.08
+THA,Thailand,Asia,17287.0,68714519.0,Organization,2.47
+THA,Thailand,Asia,17287.0,68714519.0,Somatic maintenance,10.44
+THA,Thailand,Asia,17287.0,68714519.0,Technosphere modification,0.91
+TJK,Tajikistan,Asia,3484.0,9321023.0,Deliberate neural restructuring,2.08
+TJK,Tajikistan,Asia,3484.0,9321023.0,Experience oriented,6.89
+TJK,Tajikistan,Asia,3484.0,9321023.0,Food provision,1.08
+TJK,Tajikistan,Asia,3484.0,9321023.0,Maintenance of surroundings,1.1
+TJK,Tajikistan,Asia,3484.0,9321023.0,Nonfood provision,0.14
+TJK,Tajikistan,Asia,3484.0,9321023.0,Organization,2.09
+TJK,Tajikistan,Asia,3484.0,9321023.0,Somatic maintenance,10.38
+TJK,Tajikistan,Asia,3484.0,9321023.0,Technosphere modification,0.63
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Deliberate neural restructuring,2.08
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Experience oriented,6.89
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Food provision,1.08
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Maintenance of surroundings,1.1
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Nonfood provision,0.14
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Organization,2.09
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Somatic maintenance,10.38
+TKM,Turkmenistan,Asia,15661.0,5942094.0,Technosphere modification,0.63
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Deliberate neural restructuring,1.07
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Experience oriented,6.81
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Food provision,1.54
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Maintenance of surroundings,0.56
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Nonfood provision,0.09
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Organization,2.57
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Somatic maintenance,10.42
+TLS,Timor-Leste,Asia,3206.0,1293120.0,Technosphere modification,0.92
+TON,Tonga,Asia,5869.0,103199.0,Deliberate neural restructuring,1.17
+TON,Tonga,Asia,5869.0,103199.0,Experience oriented,6.82
+TON,Tonga,Asia,5869.0,103199.0,Food provision,1.47
+TON,Tonga,Asia,5869.0,103199.0,Maintenance of surroundings,0.55
+TON,Tonga,Asia,5869.0,103199.0,Nonfood provision,0.09
+TON,Tonga,Asia,5869.0,103199.0,Organization,2.45
+TON,Tonga,Asia,5869.0,103199.0,Somatic maintenance,10.42
+TON,Tonga,Asia,5869.0,103199.0,Technosphere modification,1.03
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Deliberate neural restructuring,1.45
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Experience oriented,6.07
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Food provision,1.81
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Maintenance of surroundings,1.3
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Nonfood provision,0.11
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Organization,2.16
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Somatic maintenance,10.33
+TTO,Trinidad and Tobago,Americas,23728.0,1394969.0,Technosphere modification,0.76
+TUN,Tunisia,Africa,9593.0,11694721.0,Deliberate neural restructuring,1.63
+TUN,Tunisia,Africa,9593.0,11694721.0,Experience oriented,7.13
+TUN,Tunisia,Africa,9593.0,11694721.0,Food provision,1.75
+TUN,Tunisia,Africa,9593.0,11694721.0,Maintenance of surroundings,0.81
+TUN,Tunisia,Africa,9593.0,11694721.0,Nonfood provision,0.12
+TUN,Tunisia,Africa,9593.0,11694721.0,Organization,2.32
+TUN,Tunisia,Africa,9593.0,11694721.0,Somatic maintenance,9.61
+TUN,Tunisia,Africa,9593.0,11694721.0,Technosphere modification,0.61
+TUR,Turkey,Asia,28678.0,72326992.0,Deliberate neural restructuring,1.29
+TUR,Turkey,Asia,28678.0,72326992.0,Experience oriented,7.51
+TUR,Turkey,Asia,28678.0,72326992.0,Food provision,1.48
+TUR,Turkey,Asia,28678.0,72326992.0,Maintenance of surroundings,0.83
+TUR,Turkey,Asia,28678.0,72326992.0,Nonfood provision,0.06
+TUR,Turkey,Asia,28678.0,72326992.0,Organization,1.9
+TUR,Turkey,Asia,28678.0,72326992.0,Somatic maintenance,10.34
+TUR,Turkey,Asia,28678.0,72326992.0,Technosphere modification,0.59
+TWN,Taiwan,Asia,52823.0,23773881.0,Deliberate neural restructuring,1.3
+TWN,Taiwan,Asia,52823.0,23773881.0,Experience oriented,6.85
+TWN,Taiwan,Asia,52823.0,23773881.0,Food provision,2.06
+TWN,Taiwan,Asia,52823.0,23773881.0,Maintenance of surroundings,0.77
+TWN,Taiwan,Asia,52823.0,23773881.0,Nonfood provision,0.17
+TWN,Taiwan,Asia,52823.0,23773881.0,Organization,1.69
+TWN,Taiwan,Asia,52823.0,23773881.0,Somatic maintenance,10.3
+TWN,Taiwan,Asia,52823.0,23773881.0,Technosphere modification,0.85
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Deliberate neural restructuring,1.38
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Experience oriented,6.22
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Food provision,2.33
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Maintenance of surroundings,0.69
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Nonfood provision,0.13
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Organization,2.32
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Somatic maintenance,10.73
+TZA,United Republic of Tanzania,Africa,2674.0,49960563.0,Technosphere modification,0.2
+UGA,Uganda,Africa,2440.0,41166588.0,Deliberate neural restructuring,1.29
+UGA,Uganda,Africa,2440.0,41166588.0,Experience oriented,6.55
+UGA,Uganda,Africa,2440.0,41166588.0,Food provision,2.02
+UGA,Uganda,Africa,2440.0,41166588.0,Maintenance of surroundings,0.86
+UGA,Uganda,Africa,2440.0,41166588.0,Nonfood provision,0.11
+UGA,Uganda,Africa,2440.0,41166588.0,Organization,2.13
+UGA,Uganda,Africa,2440.0,41166588.0,Somatic maintenance,10.67
+UGA,Uganda,Africa,2440.0,41166588.0,Technosphere modification,0.37
+UKR,Ukraine,Europe,12427.0,44487708.0,Deliberate neural restructuring,1.03
+UKR,Ukraine,Europe,12427.0,44487708.0,Experience oriented,6.42
+UKR,Ukraine,Europe,12427.0,44487708.0,Food provision,1.59
+UKR,Ukraine,Europe,12427.0,44487708.0,Maintenance of surroundings,1.03
+UKR,Ukraine,Europe,12427.0,44487708.0,Nonfood provision,0.33
+UKR,Ukraine,Europe,12427.0,44487708.0,Organization,2.11
+UKR,Ukraine,Europe,12427.0,44487708.0,Somatic maintenance,10.63
+UKR,Ukraine,Europe,12427.0,44487708.0,Technosphere modification,0.85
+URY,Uruguay,Americas,21290.0,3449290.0,Deliberate neural restructuring,1.23
+URY,Uruguay,Americas,21290.0,3449290.0,Experience oriented,7.15
+URY,Uruguay,Americas,21290.0,3449290.0,Food provision,1.03
+URY,Uruguay,Americas,21290.0,3449290.0,Maintenance of surroundings,0.73
+URY,Uruguay,Americas,21290.0,3449290.0,Nonfood provision,0.1
+URY,Uruguay,Americas,21290.0,3449290.0,Organization,2.67
+URY,Uruguay,Americas,21290.0,3449290.0,Somatic maintenance,10.31
+URY,Uruguay,Americas,21290.0,3449290.0,Technosphere modification,0.78
+USA,United States of America,Americas,60114.0,329064917.0,Deliberate neural restructuring,1.13
+USA,United States of America,Americas,60114.0,329064917.0,Experience oriented,7.13
+USA,United States of America,Americas,60114.0,329064917.0,Food provision,0.78
+USA,United States of America,Americas,60114.0,329064917.0,Maintenance of surroundings,0.83
+USA,United States of America,Americas,60114.0,329064917.0,Nonfood provision,0.06
+USA,United States of America,Americas,60114.0,329064917.0,Organization,2.71
+USA,United States of America,Americas,60114.0,329064917.0,Somatic maintenance,10.64
+USA,United States of America,Americas,60114.0,329064917.0,Technosphere modification,0.73
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Deliberate neural restructuring,2.08
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Experience oriented,6.89
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Food provision,1.08
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Maintenance of surroundings,1.1
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Nonfood provision,0.14
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Organization,2.09
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Somatic maintenance,10.38
+UZB,Uzbekistan,Asia,7061.0,32981715.0,Technosphere modification,0.63
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Deliberate neural restructuring,1.45
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Experience oriented,6.07
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Food provision,1.81
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Maintenance of surroundings,1.3
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Nonfood provision,0.11
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Organization,2.16
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Somatic maintenance,10.33
+VCT,Saint Vincent and the Grenadines,Americas,11950.0,110593.0,Technosphere modification,0.76
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Deliberate neural restructuring,1.26
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Experience oriented,7.13
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Food provision,0.96
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Maintenance of surroundings,0.71
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Nonfood provision,0.12
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Organization,2.78
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Somatic maintenance,10.24
+VEN,Venezuela (Bolivarian Republic of),Americas,4909.0,29402480.0,Technosphere modification,0.77
+VNM,Viet Nam,Asia,10303.0,96462108.0,Deliberate neural restructuring,1.06
+VNM,Viet Nam,Asia,10303.0,96462108.0,Experience oriented,6.82
+VNM,Viet Nam,Asia,10303.0,96462108.0,Food provision,1.54
+VNM,Viet Nam,Asia,10303.0,96462108.0,Maintenance of surroundings,0.52
+VNM,Viet Nam,Asia,10303.0,96462108.0,Nonfood provision,0.1
+VNM,Viet Nam,Asia,10303.0,96462108.0,Organization,2.3
+VNM,Viet Nam,Asia,10303.0,96462108.0,Somatic maintenance,10.43
+VNM,Viet Nam,Asia,10303.0,96462108.0,Technosphere modification,1.24
+VUT,Vanuatu,Asia,2451.0,299882.0,Deliberate neural restructuring,1.19
+VUT,Vanuatu,Asia,2451.0,299882.0,Experience oriented,6.83
+VUT,Vanuatu,Asia,2451.0,299882.0,Food provision,1.68
+VUT,Vanuatu,Asia,2451.0,299882.0,Maintenance of surroundings,0.6
+VUT,Vanuatu,Asia,2451.0,299882.0,Nonfood provision,0.09
+VUT,Vanuatu,Asia,2451.0,299882.0,Organization,2.73
+VUT,Vanuatu,Asia,2451.0,299882.0,Somatic maintenance,10.42
+VUT,Vanuatu,Asia,2451.0,299882.0,Technosphere modification,0.47
+WSM,Samoa,Asia,5359.0,197093.0,Deliberate neural restructuring,1.07
+WSM,Samoa,Asia,5359.0,197093.0,Experience oriented,6.81
+WSM,Samoa,Asia,5359.0,197093.0,Food provision,1.54
+WSM,Samoa,Asia,5359.0,197093.0,Maintenance of surroundings,0.56
+WSM,Samoa,Asia,5359.0,197093.0,Nonfood provision,0.09
+WSM,Samoa,Asia,5359.0,197093.0,Organization,2.57
+WSM,Samoa,Asia,5359.0,197093.0,Somatic maintenance,10.42
+WSM,Samoa,Asia,5359.0,197093.0,Technosphere modification,0.92
+YEM,Yemen,Asia,1827.0,25823488.0,Deliberate neural restructuring,1.39
+YEM,Yemen,Asia,1827.0,25823488.0,Experience oriented,7.34
+YEM,Yemen,Asia,1827.0,25823488.0,Food provision,1.3
+YEM,Yemen,Asia,1827.0,25823488.0,Maintenance of surroundings,0.81
+YEM,Yemen,Asia,1827.0,25823488.0,Nonfood provision,0.12
+YEM,Yemen,Asia,1827.0,25823488.0,Organization,1.96
+YEM,Yemen,Asia,1827.0,25823488.0,Somatic maintenance,10.64
+YEM,Yemen,Asia,1827.0,25823488.0,Technosphere modification,0.45
+ZAF,South Africa,Africa,11406.0,51216967.0,Deliberate neural restructuring,1.35
+ZAF,South Africa,Africa,11406.0,51216967.0,Experience oriented,6.8
+ZAF,South Africa,Africa,11406.0,51216967.0,Food provision,1.1
+ZAF,South Africa,Africa,11406.0,51216967.0,Maintenance of surroundings,0.93
+ZAF,South Africa,Africa,11406.0,51216967.0,Nonfood provision,0.2
+ZAF,South Africa,Africa,11406.0,51216967.0,Organization,2.04
+ZAF,South Africa,Africa,11406.0,51216967.0,Somatic maintenance,11.15
+ZAF,South Africa,Africa,11406.0,51216967.0,Technosphere modification,0.46
+ZMB,Zambia,Africa,3168.0,17861034.0,Deliberate neural restructuring,1.24
+ZMB,Zambia,Africa,3168.0,17861034.0,Experience oriented,6.55
+ZMB,Zambia,Africa,3168.0,17861034.0,Food provision,1.97
+ZMB,Zambia,Africa,3168.0,17861034.0,Maintenance of surroundings,0.89
+ZMB,Zambia,Africa,3168.0,17861034.0,Nonfood provision,0.11
+ZMB,Zambia,Africa,3168.0,17861034.0,Organization,2.2
+ZMB,Zambia,Africa,3168.0,17861034.0,Somatic maintenance,10.68
+ZMB,Zambia,Africa,3168.0,17861034.0,Technosphere modification,0.34
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Deliberate neural restructuring,1.28
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Experience oriented,6.55
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Food provision,2.09
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Maintenance of surroundings,0.9
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Nonfood provision,0.19
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Organization,2.0
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Somatic maintenance,10.66
+ZWE,Zimbabwe,Africa,2485.0,14645473.0,Technosphere modification,0.33

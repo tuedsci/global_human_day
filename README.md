@@ -38,8 +38,7 @@ A few scenes add context from other public sources, each cited on the page:
 
 - Sleep: a [global wearables study](https://pubmed.ncbi.nlm.nih.gov/32886772/) (SLEEP, 2021)
 - Travel: [Marchetti's constant](https://en.wikipedia.org/wiki/Marchetti%27s_constant)
-- Gender: [ILO care-economy data](https://www.ilo.org/topics/care-economy) and the
-  [OECD Time Use Database](https://www.oecd.org/en/data/datasets/time-use-database.html)
+- Gender: [ILO care-economy data](https://www.ilo.org/topics/care-economy) & UN Women (global unpaid-care figures, SDG 5.4.1)
 - Enjoyment: the [Day Reconstruction Method](https://www.science.org/doi/10.1126/science.1103572)
   (Kahneman et al., Science 2004)
 

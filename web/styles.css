@@ -213,8 +213,17 @@ svg text { fill: var(--ink); }
 .controls button { background: var(--bg-soft); color: var(--muted); border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-size: 13px; cursor: pointer; transition: all 0.15s ease; }
 .controls button:hover { color: var(--ink); border-color: var(--muted); }
 .controls button.active { color: #0c1018; font-weight: 700; }
-.readout { text-align: center; color: var(--muted); font-size: 14px; min-height: 1.4em; margin-top: 6px; }
-.readout strong { color: var(--ink); }
+/* per-activity readout: a shaded box like .insight, but in the cool second accent so it
+   reads as "dive-deeper detail" rather than the gold grand takeaway */
+.readout {
+  margin: 14px 0 2px; padding: 13px 18px;
+  border-left: 3px solid var(--accent2);
+  background: color-mix(in srgb, var(--accent2) 10%, transparent);
+  border-radius: 0 12px 12px 0;
+  color: var(--ink); font-size: 15.5px; line-height: 1.5;
+}
+.readout strong { color: var(--accent2); font-weight: 700; }
+.readout:empty { display: none; }
 
 /* methodology */
 .method { background: var(--bg-card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }

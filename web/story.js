@@ -41,7 +41,7 @@ document.querySelectorAll(".scene, .chapter-break").forEach(s => io.observe(s));
 const CHAPTER_OF = {
   "hero": 0, "kpis": 0, "whole": 0, "grand-scene": 0,
   "universal-scene": 1, "sleep-scene": 1, "marchetti-scene": 1,
-  "divergence-scene": 2, "income-scene": 2, "gender-scene": 2,
+  "divergence-scene": 2, "income-scatter-scene": 2, "growingup-scene": 2, "paidunpaid-scene": 2, "gender-scene": 2,
   "enjoyment-scene": 3, "discovery": 3, "wrap": 3,
   "method-scene": 4,
 };
@@ -104,20 +104,24 @@ Promise.all([
   d3.csv("data/categories.csv", d => ({ category: d.category, grand: d.grand, hours: +d.hoursPerDay, share: +d.share_pct })),
   d3.csv("data/grand.csv", d => ({ grand: d.grand, hours: +d.hoursPerDay, share: +d.share_pct })),
   d3.csv("data/regions_day.csv", d => ({ continent: d.continent, category: d.category, hours: +d.hoursPerDay })),
-  d3.csv("data/income_gradient.csv", d => ({ income: d.income_group, category: d.category, hours: +d.hoursPerDay })),
   d3.csv("data/variability.csv", d => ({ subcategory: d.subcategory, category: d.category, global: +d.global_hours, min: +d.min_cont, max: +d.max_cont, range: +d.range, cv: +d.cv })),
   d3.csv("data/summary.csv", d => ({ metric: d.metric, value: +d.value })),
   d3.csv("data/gender_day.csv", d => ({ worktype: d.worktype, men: +d.men, women: +d.women })),
   d3.csv("data/sleep_compare.csv", d => ({ source: d.source, label: d.label, hours: +d.hours, note: d.note })),
   d3.csv("data/enjoyment.csv", d => ({ rank: +d.rank, activity: d.activity, category: d.category, hours: +d.hours })),
-]).then(([kpis, gday, cats, grand, regions, income, variability, summary,
-          gender, sleepCompare, enjoyment]) => {
+  d3.csv("data/paid_unpaid.csv", d => ({ activity: d.activity, paid: +d.paid, unpaid: +d.unpaid, total: +d.total, unpaidShare: +d.unpaid_share })),
+  d3.csv("data/growing_up.csv", d => ({ age: +d.age, group: d.group, hours: +d.hours })),
+  d3.csv("data/country_income.csv", d => ({ iso: d.countryISO3, country: d.country, continent: d.continent, gdp: +d.gdp, pop: +d.pop, category: d.category, hours: +d.hours })),
+]).then(([kpis, gday, cats, grand, regions, variability, summary,
+          gender, sleepCompare, enjoyment, paidUnpaid, growingUp, countryIncome]) => {
   drawKPIs(kpis);
   drawClock(cats);
   drawGrand(grand);
   drawUniversal(gday, variability);
   drawDivergence(regions);
-  drawIncome(income);
+  drawIncomeScatter(countryIncome);
+  drawGrowingUp(growingUp);
+  drawPaidUnpaid(paidUnpaid);
   drawDiscovery(summary);
   drawSleepCompare(sleepCompare);
   drawMarchetti(variability);
@@ -360,95 +364,6 @@ function drawDivergence(regions) {
   render();
 }
 
-/* ---------- Scene: income gradient (interactive category select) ---------- */
-function drawIncome(income) {
-  const order = ["Low income", "Lower-middle", "Upper-middle", "High income"];
-  const categories = CAT_ORDER.filter(c => income.some(d => d.category === c));
-  const controls = d3.select("#income-controls");
-  const m = { top: 20, right: 200, bottom: 40, left: 50 }, w = 860, h = 340;
-  const svg = mkSvg("#income", w, h, "Line chart of hours per day by activity across four income groups; food provision falls as income rises while leisure and building rise.");
-  const g = svg.append("g");
-  const x = d3.scalePoint().domain(order).range([m.left, w - m.right]).padding(0.3);
-  const y = d3.scaleLinear().domain([0, d3.max(income, d => d.hours) * 1.1]).range([h - m.bottom, m.top]);
-  g.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.bottom})`).call(d3.axisBottom(x));
-  g.append("g").attr("class", "axis").attr("transform", `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d => `${d}h`));
-  const plot = g.append("g");
-
-  const valuesFor = c => order.map(gp => ({
-    income: gp, category: c,
-    hours: (income.find(d => d.category === c && d.income === gp) || {}).hours || 0,
-  }));
-  // default on: three categories whose share clearly shifts with income
-  // (food falls; experience and technosphere rise) plus Somatic maintenance as the
-  // flat reference line - the body's upkeep barely changes, so we don't just rest more.
-  const DEFAULT_ON = ["Food provision", "Experience oriented", "Technosphere modification", "Somatic maintenance"];
-  const active = new Set(DEFAULT_ON.filter(c => categories.includes(c)));
-  if (!active.size) categories.slice(0, 4).forEach(c => active.add(c));
-
-  controls.selectAll("button").data(categories).join("button").text(d => d)
-    .style("border-color", d => catColor(d))
-    .classed("active", d => active.has(d))
-    .style("background", d => active.has(d) ? catColor(d) : null)
-    .style("color", d => active.has(d) ? "#0c1018" : null)
-    .on("click", function (e, c) {
-      if (active.has(c)) active.delete(c); else active.add(c);
-      d3.select(this).classed("active", active.has(c))
-        .style("background", active.has(c) ? catColor(c) : null)
-        .style("color", active.has(c) ? "#0c1018" : null);
-      render();
-    });
-
-  const line = d3.line().x(d => x(d.income)).y(d => y(d.hours));
-  function render() {
-    const series = categories.filter(c => active.has(c)).map(c => ({ category: c, values: valuesFor(c) }));
-
-    plot.selectAll("path.grad").data(series, d => d.category).join(
-      enter => enter.append("path").attr("class", "grad").attr("fill", "none").attr("stroke-width", 2.5)
-        .attr("stroke", d => catColor(d.category)).attr("d", d => line(d.values)).attr("opacity", 0)
-        .call(s => s.transition().duration(500).attr("opacity", 1)),
-      up => up.call(s => s.transition().duration(500).attr("d", d => line(d.values))),
-      ex => ex.remove());
-
-    // end-of-line labels, pushed apart vertically so they never overlap, with connectors
-    const labelX = w - m.right + 14, edge = x(order[order.length - 1]);
-    const lastY = s => y(s.values[s.values.length - 1].hours);
-    const items = series.map(s => ({ category: s.category, yEnd: lastY(s) })).sort((a, b) => a.yEnd - b.yEnd);
-    const gap = 15, minY = m.top + 2, maxY = h - m.bottom - 2;
-    items.forEach((it, i) => { it.ly = i === 0 ? Math.max(it.yEnd, minY) : Math.max(it.yEnd, items[i - 1].ly + gap); });
-    const over = items.length ? items[items.length - 1].ly - maxY : 0;
-    if (over > 0) items.forEach(it => { it.ly = Math.max(minY, it.ly - over); });
-    const lyOf = Object.fromEntries(items.map(it => [it.category, it.ly]));
-
-    plot.selectAll("polyline.lead").data(series, d => d.category).join(
-      enter => enter.append("polyline").attr("class", "lead").attr("fill", "none").attr("stroke-width", 1).attr("opacity", 0.45)
-        .attr("stroke", d => catColor(d.category)),
-      up => up, ex => ex.remove())
-      .attr("stroke", d => catColor(d.category))
-      .transition().duration(500)
-      .attr("points", d => `${edge},${lastY(d)} ${edge + 8},${lyOf[d.category]} ${labelX - 3},${lyOf[d.category]}`);
-
-    plot.selectAll("text.end").data(series, d => d.category).join(
-      enter => enter.append("text").attr("class", "end").attr("font-size", 11).attr("font-weight", 600)
-        .attr("fill", d => catColor(d.category)).attr("x", labelX).attr("dy", "0.35em")
-        .text(d => d.category).attr("opacity", 0).attr("y", d => lyOf[d.category])
-        .call(s => s.transition().duration(500).attr("opacity", 1)),
-      up => up.call(s => s.transition().duration(500).attr("y", d => lyOf[d.category])),
-      ex => ex.remove());
-
-    // hover points showing the actual value at each income group
-    plot.selectAll("circle.pt").data(series.flatMap(s => s.values), d => d.category + d.income).join(
-      enter => enter.append("circle").attr("class", "pt").attr("r", 0)
-        .attr("cx", d => x(d.income)).attr("cy", d => y(d.hours))
-        .attr("fill", d => catColor(d.category)).attr("stroke", "#0c1018").attr("stroke-width", 1.5)
-        .call(s => s.transition().duration(500).attr("r", 4)),
-      up => up.call(s => s.transition().duration(500).attr("cx", d => x(d.income)).attr("cy", d => y(d.hours))),
-      ex => ex.remove())
-      .on("mousemove", (e, d) => showTip(`<div class="t-title">${d.category}</div><div class="t-val">${d.hours.toFixed(2)} h</div><div>${d.income}</div>`, e))
-      .on("mouseout", hideTip);
-  }
-  render();
-}
-
 /* ---------- Scene: discovery ---------- */
 function drawDiscovery(summary) {
   const S = new Map(summary.map(d => [d.metric, d.value]));
@@ -602,14 +517,194 @@ function drawEnjoyment(rows) {
     .attr("fill", "#e7ecf3").attr("font-size", 11.5).attr("font-weight", 600).text(d => d.activity);
 }
 
+/* ---------- Scene: paid vs unpaid work ---------- */
+function drawPaidUnpaid(rows) {
+  const PAID = "#56B4E9", UNPAID = "#CC79A7";
+  const m = { top: 36, right: 56, bottom: 26, left: 176 }, w = 760, barH = 30;
+  const h = rows.length * barH + m.top + m.bottom;
+  const svg = mkSvg("#paidunpaid", w, h, "Stacked bars: each work activity split into paid and unpaid hours; cooking, cleaning and care are almost entirely unpaid, while farming, making and admin are mostly paid.");
+  const g = svg.append("g");
+  const x = d3.scaleLinear().domain([0, d3.max(rows, d => d.total) * 1.05]).range([m.left, w - m.right]);
+  const y = d3.scaleBand().domain(rows.map(d => d.activity)).range([m.top, h - m.bottom]).padding(0.26);
+
+  const lg = g.append("g").attr("transform", `translate(${m.left},14)`);
+  [["Paid (market)", PAID], ["Unpaid", UNPAID]].forEach((d, i) => {
+    const gx = lg.append("g").attr("transform", `translate(${i * 130},0)`);
+    gx.append("rect").attr("width", 12).attr("height", 12).attr("y", -10).attr("rx", 2).attr("fill", d[1]);
+    gx.append("text").attr("x", 18).attr("fill", "#c9d3e0").attr("font-size", 12).text(d[1] === PAID ? "Paid (market)" : "Unpaid");
+  });
+  g.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.bottom})`)
+    .call(d3.axisBottom(x).ticks(4).tickFormat(d => `${d}h`));
+
+  const tip = d => `<div class="t-title">${d.activity}</div><div>paid <span class="t-val">${Math.round(d.paid * 60)} min</span> &middot; unpaid <span class="t-val">${Math.round(d.unpaid * 60)} min</span></div><div style="color:#97a3b4">${d.unpaidShare}% unpaid</div>`;
+  const row = g.selectAll("g.row").data(rows).join("g").attr("class", "row")
+    .on("mousemove", (e, d) => showTip(tip(d), e)).on("mouseout", hideTip);
+  row.append("rect").attr("x", m.left).attr("y", d => y(d.activity)).attr("height", y.bandwidth()).attr("rx", 2)
+    .attr("fill", PAID).attr("width", 0)
+    .transition().duration(800).delay((d, i) => i * 50).attr("width", d => x(d.paid) - m.left);
+  row.append("rect").attr("y", d => y(d.activity)).attr("height", y.bandwidth()).attr("rx", 2)
+    .attr("fill", UNPAID).attr("x", d => x(d.paid)).attr("width", 0)
+    .transition().duration(800).delay((d, i) => i * 50).attr("width", d => x(d.total) - x(d.paid));
+
+  g.selectAll("text.lbl").data(rows).join("text").attr("class", "lbl")
+    .attr("x", m.left - 10).attr("y", d => y(d.activity) + y.bandwidth() / 2).attr("dy", "0.35em")
+    .attr("text-anchor", "end").attr("fill", "#c9d3e0").attr("font-size", 12).text(d => d.activity);
+  g.selectAll("text.pct").data(rows).join("text").attr("class", "pct")
+    .attr("x", d => x(d.total) + 6).attr("y", d => y(d.activity) + y.bandwidth() / 2).attr("dy", "0.35em")
+    .attr("fill", "#97a3b4").attr("font-size", 11).attr("opacity", 0).text(d => `${Math.round(d.unpaidShare)}% unpaid`)
+    .transition().delay(650).duration(400).attr("opacity", 1);
+
+  const paid = d3.sum(rows, d => d.paid), unpaid = d3.sum(rows, d => d.unpaid);
+  d3.select("#paidunpaid-readout").html(
+    `Averaged across everyone, the day holds about <strong>${unpaid.toFixed(1)}h of unpaid work</strong> &mdash; `
+    + `a little more than the <strong>${paid.toFixed(1)}h of paid work</strong> &mdash; and the unpaid half is overwhelmingly cooking, cleaning, and care.`);
+}
+
+/* ---------- Scene: income scatter (country by country) ---------- */
+function drawIncomeScatter(rows) {
+  const CATS = ["Food provision", "Experience oriented", "Technosphere modification",
+    "Deliberate neural restructuring", "Somatic maintenance"].filter(c => rows.some(r => r.category === c));
+  const CONT = { Africa: "#E69F00", Americas: "#56B4E9", Asia: "#CC79A7", Europe: "#009E73", Oceania: "#D55E00" };
+  const MEANING = {
+    "Food provision": "growing and preparing food",
+    "Experience oriented": "leisure, media and socializing",
+    "Technosphere modification": "building and maintaining the made world",
+    "Deliberate neural restructuring": "schooling, study and worship",
+    "Somatic maintenance": "sleep, hygiene and self-care",
+  };
+  const controls = d3.select("#income-scatter-controls");
+  const m = { top: 16, right: 20, bottom: 46, left: 54 }, w = 780, h = 440;
+  const svg = mkSvg("#income-scatter", w, h, "Scatter: each country by GDP per capita (log scale) versus hours per day on the selected activity; dot size is population, color is continent.");
+  const g = svg.append("g");
+  const gx = rows.map(r => r.gdp);
+  const x = d3.scaleLog().domain([d3.min(gx) * 0.9, d3.max(gx) * 1.1]).range([m.left, w - m.right]);
+  const y = d3.scaleLinear().range([h - m.bottom, m.top]);
+  const rad = d3.scaleSqrt().domain([0, d3.max(rows, d => d.pop)]).range([2, 24]);
+
+  g.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.bottom})`)
+    .call(d3.axisBottom(x).tickValues([1000, 3000, 10000, 30000, 100000]).tickFormat(d => "$" + d3.format(",")(d)));
+  g.append("text").attr("x", (m.left + w - m.right) / 2).attr("y", h - 8).attr("text-anchor", "middle")
+    .attr("fill", "#97a3b4").attr("font-size", 12).text("GDP per capita (log scale) \u2192");
+  const yAxisG = g.append("g").attr("class", "axis").attr("transform", `translate(${m.left},0)`);
+  const yLab = g.append("text").attr("transform", `translate(15,${(m.top + h - m.bottom) / 2}) rotate(-90)`)
+    .attr("text-anchor", "middle").attr("fill", "#97a3b4").attr("font-size", 12);
+  const trend = g.append("line").attr("stroke", ACCENT).attr("stroke-width", 2).attr("stroke-dasharray", "5 4").attr("opacity", 0.85);
+  const plot = g.append("g");
+
+  const lg = g.append("g").attr("transform", `translate(${m.left + 8},${m.top})`);
+  Object.entries(CONT).forEach(([k, c], i) => {
+    const rr = lg.append("g").attr("transform", `translate(0,${i * 16})`);
+    rr.append("circle").attr("r", 5).attr("cx", 5).attr("fill", c);
+    rr.append("text").attr("x", 15).attr("dy", "0.32em").attr("fill", "#c9d3e0").attr("font-size", 11).text(k);
+  });
+
+  let sel = CATS.includes("Food provision") ? "Food provision" : CATS[0];
+  controls.selectAll("button").data(CATS).join("button").text(d => d)
+    .classed("active", d => d === sel).style("border-color", d => catColor(d))
+    .style("background", d => d === sel ? catColor(d) : null).style("color", d => d === sel ? "#0c1018" : null)
+    .on("click", function (e, c) {
+      sel = c;
+      controls.selectAll("button").classed("active", d => d === sel)
+        .style("background", d => d === sel ? catColor(d) : null).style("color", d => d === sel ? "#0c1018" : null);
+      render();
+    });
+
+  function render() {
+    const data = rows.filter(r => r.category === sel);
+    y.domain([0, d3.max(data, d => d.hours) * 1.1]);
+    yAxisG.transition().duration(500).call(d3.axisLeft(y).ticks(5).tickFormat(d => `${d}h`));
+    yLab.text(`hours/day: ${sel}`);
+
+    plot.selectAll("circle").data(data, d => d.iso).join(
+      enter => enter.append("circle").attr("cx", d => x(d.gdp)).attr("cy", d => y(d.hours)).attr("r", 0)
+        .attr("fill", d => CONT[d.continent] || "#888").attr("opacity", 0.66)
+        .attr("stroke", "#0c1018").attr("stroke-width", 0.5)
+        .call(s => s.transition().duration(600).attr("r", d => rad(d.pop))),
+      up => up.call(s => s.transition().duration(600).attr("cy", d => y(d.hours)).attr("r", d => rad(d.pop))),
+      ex => ex.remove())
+      .on("mousemove", (e, d) => showTip(`<div class="t-title">${d.country}</div><div class="t-val">${d.hours.toFixed(2)} h/day</div><div style="color:#97a3b4">$${d3.format(",")(d.gdp)} &middot; ${d.continent}</div>`, e))
+      .on("mouseout", hideTip);
+
+    // linear fit of hours on log10(GDP) -> trend line + Pearson r
+    const p = data.map(d => ({ x: Math.log10(d.gdp), y: d.hours }));
+    const n = p.length, sx = d3.sum(p, d => d.x), sy = d3.sum(p, d => d.y);
+    const sxx = d3.sum(p, d => d.x * d.x), sxy = d3.sum(p, d => d.x * d.y);
+    const b = (n * sxy - sx * sy) / (n * sxx - sx * sx), a = (sy - b * sx) / n;
+    const mn = d3.min(gx), mx = d3.max(gx);
+    trend.transition().duration(500)
+      .attr("x1", x(mn)).attr("y1", y(a + b * Math.log10(mn)))
+      .attr("x2", x(mx)).attr("y2", y(a + b * Math.log10(mx)));
+    const mxb = sx / n, myb = sy / n;
+    const cov = d3.sum(p, d => (d.x - mxb) * (d.y - myb));
+    const vx = d3.sum(p, d => (d.x - mxb) ** 2), vy = d3.sum(p, d => (d.y - myb) ** 2);
+    const r = cov / Math.sqrt(vx * vy);
+    const meaning = MEANING[sel] || sel.toLowerCase();
+    // Judge the qualifier by practical effect size, not correlation strength alone.
+    // r only says how tightly the dots hug the line; a huge, near-constant activity like
+    // somatic maintenance can have a real but tiny slope. So we scale the change predicted
+    // across the income span by the activity's own average, and use |r| only as a noise gate.
+    const delta = b * (Math.log10(mx) - Math.log10(mn));   // predicted change, low -> high income
+    const rel = Math.abs(delta) / myb;                     // as a share of the activity's average
+    let msg;
+    if (Math.abs(r) < 0.12 || rel < 0.06) {
+      msg = `Time spent on <strong>${meaning}</strong> hardly changes with income &mdash; rich or poor, it stays about the same.`;
+    } else {
+      const strength = rel < 0.20 ? "a little" : rel < 0.45 ? "noticeably" : "far";
+      const dir = delta < 0 ? "less" : "more";
+      msg = `As countries grow richer, they spend <strong>${strength} ${dir}</strong> time on <strong>${meaning}</strong>.`;
+    }
+    d3.select("#income-scatter-readout").html(msg);
+  }
+  render();
+}
+
+/* ---------- Scene: growing up (the day by age 0-17) ---------- */
+function drawGrowingUp(rows) {
+  const ORDER = ["Sleep", "Eating & self-care", "School & study", "Play, media & social", "Chores & work"];
+  const COLORS = { "Sleep": "#0072B2", "Eating & self-care": "#E69F00", "School & study": "#56B4E9", "Play, media & social": "#009E73", "Chores & work": "#D55E00" };
+  const ages = Array.from(new Set(rows.map(d => d.age))).sort((a, b) => a - b);
+  const byAge = ages.map(a => {
+    const o = { age: a };
+    ORDER.forEach(grp => { o[grp] = (rows.find(r => r.age === a && r.group === grp) || {}).hours || 0; });
+    return o;
+  });
+  const m = { top: 16, right: 158, bottom: 40, left: 46 }, w = 780, h = 380;
+  const svg = mkSvg("#growingup", w, h, "Stacked area of the average day from age 0 to 17: sleep shrinks from about 13 to 7.5 hours while chores and work grow from nothing to nearly 3 hours.");
+  const g = svg.append("g");
+  const x = d3.scaleLinear().domain([0, 17]).range([m.left, w - m.right]);
+  const y = d3.scaleLinear().domain([0, 24]).range([h - m.bottom, m.top]);
+  const stacked = d3.stack().keys(ORDER)(byAge);
+  const area = d3.area().x(d => x(d.data.age)).y0(d => y(d[0])).y1(d => y(d[1])).curve(d3.curveMonotoneX);
+
+  g.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.bottom})`)
+    .call(d3.axisBottom(x).tickValues([0, 3, 6, 9, 12, 15, 17]).tickFormat(d => `age ${d}`));
+  g.append("g").attr("class", "axis").attr("transform", `translate(${m.left},0)`)
+    .call(d3.axisLeft(y).tickValues([0, 6, 12, 18, 24]).tickFormat(d => `${d}h`));
+
+  g.selectAll("path.band").data(stacked).join("path").attr("class", "band")
+    .attr("fill", s => COLORS[s.key]).attr("opacity", 0.92).attr("d", area)
+    .on("mousemove", (e, s) => {
+      const mx = d3.pointer(e, g.node())[0];
+      const a = Math.max(0, Math.min(17, Math.round(x.invert(mx))));
+      const val = (byAge.find(d => d.age === a) || {})[s.key] || 0;
+      showTip(`<div class="t-title">${s.key}</div><div class="t-val">${val.toFixed(1)} h</div><div style="color:#97a3b4">at age ${a}</div>`, e);
+    })
+    .on("mouseout", hideTip);
+
+  const last = stacked.map(s => ({ key: s.key, mid: (s[s.length - 1][0] + s[s.length - 1][1]) / 2 }));
+  g.selectAll("text.bl").data(last).join("text").attr("class", "bl")
+    .attr("x", w - m.right + 10).attr("y", d => y(d.mid)).attr("dy", "0.35em")
+    .attr("fill", d => COLORS[d.key]).attr("font-size", 11.5).attr("font-weight", 600).text(d => d.key);
+}
+
 /* ---------- helper ---------- */
 function mkSvg(sel, w, h, label) {
   const svg = d3.select(sel).append("svg")
     .attr("viewBox", `0 0 ${w} ${h}`).attr("width", "100%").attr("height", h)
     .attr("preserveAspectRatio", "xMidYMid meet").attr("role", "img");
-  if (label) {
-    svg.attr("aria-label", label);
-    svg.append("title").text(label);
-  }
+  // aria-label keeps the chart accessible to screen readers; we intentionally do NOT add an
+  // SVG <title> element, since that triggers a native browser tooltip on hover that clutters
+  // the interactive D3 tooltips.
+  if (label) svg.attr("aria-label", label);
   return svg;
 }

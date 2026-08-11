@@ -81,7 +81,7 @@ def main():
         arrow = "falls" if hi < lo else "rises"
         w(f"- **{c}** {arrow} from {lo:.2f}h (low income) to {hi:.2f}h (high income).")
     w("- As societies get richer, the hours freed from growing and preparing food move toward "
-      "leisure, learning, and building the technosphere - not toward more rest.")
+      "leisure and building the technosphere - not toward more rest.")
 
     w("\n## 7. Data & method notes")
     w("- Source: *The Global Human Day* (PNAS 2023), population-weighted composite of national "
